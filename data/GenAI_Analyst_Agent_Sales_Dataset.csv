@@ -1,0 +1,601 @@
+Order_ID,Order_Date,Customer_ID,Region,City,Sales_Channel,Category,Product,Quantity,Unit_Price_INR,Discount_Pct,Sales_INR,Unit_Cost_INR,Total_Cost_INR,Profit_INR,Payment_Method,Shipping_Mode,Delivery_Days,Returned
+ORD10001,2025-01-02,CUST0097,West,Mumbai,Website,Electronics,Keyboard,2,1406.71,0.15,2391.41,703.36,1406.72,984.69,UPI,Express,3,No
+ORD10002,2025-01-03,CUST0154,South,Bengaluru,Marketplace,Furniture,Study Table,1,9136.75,0.05,8679.91,5938.89,5938.89,2741.02,Cash on Delivery,Standard,3,No
+ORD10003,2025-01-03,CUST0118,East,Guwahati,Mobile App,Home & Kitchen,Cookware Set,3,2468.66,0.1,6665.38,1407.14,4221.42,2443.96,UPI,Express,5,No
+ORD10004,2025-01-03,CUST0081,East,Guwahati,Mobile App,Electronics,Laptop,3,55693.64,0.0,167080.92,40099.42,120298.26,46782.66,Net Banking,Same Day,5,No
+ORD10005,2025-01-04,CUST0107,Central,Raipur,Mobile App,Electronics,Keyboard,1,1349.57,0.1,1214.61,674.78,674.78,539.83,Credit Card,Standard,5,No
+ORD10006,2025-01-06,CUST0038,East,Patna,Mobile App,Clothing,Sneakers,5,2677.9,0.0,13389.5,1472.85,7364.25,6025.25,Credit Card,Express,3,No
+ORD10007,2025-01-07,CUST0049,Central,Bhopal,Mobile App,Home & Kitchen,Air Fryer,1,7504.11,0.05,7128.9,5027.75,5027.75,2101.15,Credit Card,Same Day,4,No
+ORD10008,2025-01-07,CUST0159,Central,Nagpur,Marketplace,Home & Kitchen,Air Fryer,2,8409.4,0.05,15977.86,5634.3,11268.6,4709.26,UPI,Same Day,2,No
+ORD10009,2025-01-08,CUST0003,East,Patna,Marketplace,Clothing,Jacket,2,3140.32,0.15,5338.54,1632.97,3265.94,2072.6,UPI,Standard,5,No
+ORD10010,2025-01-08,CUST0123,Central,Raipur,Website,Home & Kitchen,Mixer Grinder,1,3437.64,0.15,2921.99,2062.58,2062.58,859.41,Debit Card,Express,1,No
+ORD10011,2025-01-08,CUST0140,South,Kochi,Mobile App,Electronics,Smartwatch,1,6707.2,0.2,5365.76,4225.54,4225.54,0.0,UPI,Standard,5,Yes
+ORD10012,2025-01-09,CUST0021,West,Mumbai,Website,Electronics,Smartphone,3,25154.28,0.2,60370.27,19117.25,57351.75,3018.52,UPI,Express,3,No
+ORD10013,2025-01-09,CUST0154,West,Mumbai,Mobile App,Clothing,T-Shirt,1,725.27,0.15,616.48,304.61,304.61,311.87,Cash on Delivery,Express,1,No
+ORD10014,2025-01-09,CUST0046,North,Lucknow,Mobile App,Books,Fiction Novel,3,362.08,0.0,1086.24,115.87,347.61,738.63,Credit Card,Same Day,4,No
+ORD10015,2025-01-10,CUST0055,North,Delhi,Mobile App,Books,Fiction Novel,2,391.74,0.1,705.13,125.36,250.72,454.41,Credit Card,Standard,3,No
+ORD10016,2025-01-10,CUST0171,North,Lucknow,Website,Electronics,Laptop,1,53327.99,0.05,50661.59,38396.15,38396.15,12265.44,Credit Card,Standard,3,No
+ORD10017,2025-01-12,CUST0086,North,Jaipur,Website,Furniture,Study Table,1,9376.71,0.1,8439.04,6094.86,6094.86,2344.18,Debit Card,Express,5,No
+ORD10018,2025-01-12,CUST0049,South,Kochi,Mobile App,Clothing,Jacket,1,3338.04,0.1,3004.24,1735.78,1735.78,1268.46,Credit Card,Same Day,3,No
+ORD10019,2025-01-13,CUST0021,West,Surat,Website,Clothing,T-Shirt,1,710.83,0.15,604.21,298.55,298.55,305.66,UPI,Standard,5,No
+ORD10020,2025-01-14,CUST0081,West,Surat,Marketplace,Home & Kitchen,Mixer Grinder,1,3686.82,0.0,3686.82,2212.09,2212.09,1474.73,Cash on Delivery,Standard,3,No
+ORD10021,2025-01-14,CUST0070,West,Surat,Marketplace,Home & Kitchen,Water Bottle,2,533.1,0.0,1066.2,202.58,405.16,661.04,UPI,Standard,7,No
+ORD10022,2025-01-16,CUST0166,West,Mumbai,Mobile App,Books,Fiction Novel,1,378.08,0.05,359.18,120.99,120.99,238.19,Credit Card,Express,2,No
+ORD10023,2025-01-16,CUST0042,Central,Nagpur,Marketplace,Electronics,Monitor,1,12776.28,0.1,11498.65,8687.87,8687.87,2810.78,UPI,Standard,4,No
+ORD10024,2025-01-16,CUST0125,West,Surat,Mobile App,Home & Kitchen,Air Fryer,1,7921.16,0.05,7525.1,5307.18,5307.18,2217.92,Credit Card,Express,3,No
+ORD10025,2025-01-17,CUST0154,Central,Bhopal,Mobile App,Clothing,T-Shirt,1,760.8,0.1,684.72,319.54,319.54,365.18,Cash on Delivery,Standard,2,No
+ORD10026,2025-01-17,CUST0095,North,Lucknow,Mobile App,Electronics,Headphones,5,2162.72,0.05,10272.92,1189.5,5947.5,4325.42,UPI,Standard,7,No
+ORD10027,2025-01-18,CUST0138,West,Ahmedabad,Mobile App,Furniture,Sofa,4,27946.09,0.15,95016.71,19562.26,78249.04,16767.67,UPI,Express,3,No
+ORD10028,2025-01-19,CUST0092,West,Surat,Website,Books,Fiction Novel,6,396.24,0.05,2258.57,126.8,760.8,1497.77,UPI,Standard,3,No
+ORD10029,2025-01-20,CUST0177,Central,Bhopal,Marketplace,Furniture,Study Table,2,8757.25,0.15,14887.33,5692.21,11384.42,3502.91,Cash on Delivery,Express,1,No
+ORD10030,2025-01-21,CUST0164,North,Delhi,Website,Electronics,Headphones,3,2306.31,0.15,5881.09,1268.47,3805.41,2075.68,Net Banking,Express,4,No
+ORD10031,2025-01-22,CUST0093,Central,Raipur,Marketplace,Electronics,Smartwatch,3,6475.23,0.0,19425.69,4079.39,12238.17,7187.52,UPI,Express,3,No
+ORD10032,2025-01-24,CUST0077,South,Kochi,Mobile App,Clothing,Sneakers,2,2979.53,0.0,5959.06,1638.74,3277.48,2681.58,Credit Card,Standard,7,No
+ORD10033,2025-01-24,CUST0025,South,Chennai,Mobile App,Furniture,Bookshelf,2,7785.93,0.25,11678.9,5138.71,10277.42,1401.48,Cash on Delivery,Standard,2,No
+ORD10034,2025-01-25,CUST0091,North,Lucknow,Mobile App,Electronics,Headphones,1,2263.44,0.05,2150.27,1244.89,1244.89,905.38,Cash on Delivery,Standard,3,No
+ORD10035,2025-01-25,CUST0059,Central,Bhopal,Website,Electronics,Monitor,4,13049.06,0.1,46976.62,8873.36,35493.44,11483.18,UPI,Express,3,No
+ORD10036,2025-01-25,CUST0047,Central,Raipur,Mobile App,Electronics,Laptop,2,54586.24,0.15,92796.61,39302.09,78604.18,14192.43,Cash on Delivery,Standard,6,No
+ORD10037,2025-01-28,CUST0102,West,Pune,Marketplace,Electronics,Smartphone,1,25769.97,0.1,23192.97,19585.18,19585.18,3607.79,UPI,Standard,2,No
+ORD10038,2025-01-29,CUST0162,South,Hyderabad,Website,Electronics,Laptop,2,51155.51,0.1,92079.92,36831.97,73663.94,0.0,Credit Card,Standard,2,Yes
+ORD10039,2025-01-29,CUST0075,South,Hyderabad,Website,Furniture,Office Chair,1,7213.35,0.0,7213.35,4472.28,4472.28,0.0,Credit Card,Standard,3,Yes
+ORD10040,2025-01-30,CUST0087,West,Mumbai,Marketplace,Electronics,Keyboard,1,1410.05,0.0,1410.05,705.02,705.02,705.03,UPI,Standard,3,No
+ORD10041,2025-01-31,CUST0009,West,Mumbai,Mobile App,Electronics,Monitor,1,11766.2,0.2,9412.96,8001.02,8001.02,1411.94,UPI,Standard,2,No
+ORD10042,2025-01-31,CUST0045,East,Guwahati,Website,Home & Kitchen,Air Fryer,1,8008.08,0.15,6806.87,5365.41,5365.41,1441.46,Net Banking,Express,3,No
+ORD10043,2025-01-31,CUST0066,East,Guwahati,Website,Books,Programming Book,4,683.73,0.05,2598.17,239.31,957.24,1640.93,Credit Card,Standard,1,No
+ORD10044,2025-02-01,CUST0043,South,Chennai,Mobile App,Electronics,Laptop,1,54034.9,0.15,45929.67,38905.13,38905.13,7024.54,Net Banking,Standard,2,No
+ORD10045,2025-02-01,CUST0092,West,Pune,Marketplace,Electronics,Keyboard,6,1319.25,0.0,7915.5,659.62,3957.72,3957.78,UPI,Standard,6,No
+ORD10046,2025-02-02,CUST0029,West,Mumbai,Mobile App,Electronics,Monitor,1,12265.82,0.1,11039.24,8340.76,8340.76,2698.48,UPI,Express,6,No
+ORD10047,2025-02-02,CUST0100,South,Kochi,Mobile App,Clothing,T-Shirt,2,781.21,0.1,1406.18,328.11,656.22,749.96,Cash on Delivery,Express,4,No
+ORD10048,2025-02-03,CUST0048,West,Mumbai,Marketplace,Clothing,T-Shirt,2,798.41,0.0,1596.82,335.33,670.66,926.16,UPI,Express,2,No
+ORD10049,2025-02-03,CUST0039,Central,Raipur,Mobile App,Books,Programming Book,2,690.93,0.15,1174.58,241.83,483.66,690.92,Debit Card,Standard,5,No
+ORD10050,2025-02-03,CUST0178,North,Jaipur,Marketplace,Books,Fiction Novel,4,362.51,0.15,1232.53,116.0,464.0,768.53,UPI,Express,4,No
+ORD10051,2025-02-04,CUST0058,Central,Indore,Website,Furniture,Bookshelf,2,7479.6,0.1,13463.28,4936.54,9873.08,3590.2,Credit Card,Same Day,3,No
+ORD10052,2025-02-04,CUST0062,North,Jaipur,Marketplace,Electronics,Headphones,3,2362.11,0.05,6732.01,1299.16,3897.48,2834.53,Debit Card,Standard,2,No
+ORD10053,2025-02-04,CUST0085,North,Delhi,Website,Clothing,T-Shirt,1,755.56,0.0,755.56,317.34,317.34,438.22,Credit Card,Express,2,No
+ORD10054,2025-02-04,CUST0041,West,Ahmedabad,Website,Home & Kitchen,Cookware Set,4,2586.08,0.25,7758.24,1474.07,5896.28,1861.96,UPI,Standard,2,No
+ORD10055,2025-02-05,CUST0098,West,Surat,Website,Clothing,Jeans,1,1732.4,0.0,1732.4,831.55,831.55,900.85,Debit Card,Standard,3,No
+ORD10056,2025-02-05,CUST0112,West,Mumbai,Marketplace,Home & Kitchen,Cookware Set,1,2296.54,0.2,1837.23,1309.03,1309.03,528.2,UPI,Standard,3,No
+ORD10057,2025-02-06,CUST0128,South,Chennai,Website,Electronics,Smartwatch,4,6418.78,0.2,20540.1,4043.83,16175.32,4364.78,UPI,Standard,6,No
+ORD10058,2025-02-07,CUST0017,West,Pune,Marketplace,Clothing,Sneakers,2,2842.33,0.1,5116.19,1563.28,3126.56,1989.63,UPI,Standard,7,No
+ORD10059,2025-02-07,CUST0038,North,Lucknow,Mobile App,Clothing,Sneakers,1,2678.63,0.0,2678.63,1473.25,1473.25,1205.38,Debit Card,Standard,3,No
+ORD10060,2025-02-08,CUST0168,North,Jaipur,Website,Books,Fiction Novel,4,382.14,0.15,1299.28,122.28,489.12,810.16,Credit Card,Same Day,5,No
+ORD10061,2025-02-08,CUST0143,West,Pune,Website,Home & Kitchen,Air Fryer,1,7810.28,0.2,6248.22,5232.89,5232.89,1015.33,Cash on Delivery,Standard,1,No
+ORD10062,2025-02-08,CUST0119,North,Lucknow,Mobile App,Electronics,Headphones,2,2351.93,0.05,4468.67,1293.56,2587.12,1881.55,Credit Card,Express,3,No
+ORD10063,2025-02-08,CUST0032,Central,Raipur,Marketplace,Furniture,Bookshelf,3,7092.27,0.15,18085.29,4680.9,14042.7,4042.59,Debit Card,Express,4,No
+ORD10064,2025-02-09,CUST0060,South,Bengaluru,Marketplace,Books,Fiction Novel,1,378.65,0.15,321.85,121.17,121.17,200.68,Credit Card,Express,4,No
+ORD10065,2025-02-09,CUST0080,South,Chennai,Website,Furniture,Study Table,1,9507.73,0.0,9507.73,6180.02,6180.02,3327.71,UPI,Express,2,No
+ORD10066,2025-02-09,CUST0134,Central,Bhopal,Marketplace,Electronics,Keyboard,3,1369.93,0.0,4109.79,684.97,2054.91,2054.88,Debit Card,Standard,4,No
+ORD10067,2025-02-11,CUST0110,West,Ahmedabad,Website,Books,Fiction Novel,1,374.25,0.1,336.82,119.76,119.76,217.06,Debit Card,Standard,3,No
+ORD10068,2025-02-11,CUST0146,East,Kolkata,Website,Furniture,Sofa,5,25612.87,0.15,108854.7,17929.01,89645.05,19209.65,Debit Card,Standard,6,No
+ORD10069,2025-02-12,CUST0177,Central,Indore,Mobile App,Home & Kitchen,Water Bottle,3,575.72,0.15,1468.09,218.77,656.31,811.78,UPI,Standard,3,No
+ORD10070,2025-02-12,CUST0025,East,Guwahati,Mobile App,Furniture,Study Table,1,9756.41,0.15,8292.95,6341.67,6341.67,1951.28,UPI,Standard,2,No
+ORD10071,2025-02-13,CUST0071,West,Surat,Marketplace,Electronics,Laptop,6,50000.85,0.0,300005.1,36000.61,216003.66,84001.44,Cash on Delivery,Standard,1,No
+ORD10072,2025-02-13,CUST0044,West,Ahmedabad,Mobile App,Electronics,Laptop,4,49694.23,0.1,178899.23,35779.85,143119.4,35779.83,Credit Card,Standard,4,No
+ORD10073,2025-02-13,CUST0180,West,Pune,Mobile App,Books,Programming Book,2,677.23,0.0,1354.46,237.03,474.06,880.4,Credit Card,Standard,1,No
+ORD10074,2025-02-14,CUST0040,South,Kochi,Mobile App,Home & Kitchen,Air Fryer,4,7787.0,0.15,26475.8,5217.29,20869.16,5606.64,Net Banking,Express,2,No
+ORD10075,2025-02-14,CUST0028,Central,Nagpur,Website,Electronics,Smartphone,2,22737.43,0.0,45474.86,17280.45,34560.9,0.0,Net Banking,Standard,4,Yes
+ORD10076,2025-02-15,CUST0106,North,Jaipur,Mobile App,Electronics,Keyboard,4,1421.63,0.15,4833.54,710.82,2843.28,1990.26,Credit Card,Standard,5,No
+ORD10077,2025-02-16,CUST0084,East,Kolkata,Website,Home & Kitchen,Air Fryer,1,7559.55,0.0,7559.55,5064.9,5064.9,2494.65,UPI,Standard,2,No
+ORD10078,2025-02-16,CUST0082,South,Chennai,Marketplace,Books,Exam Guide,1,481.35,0.1,433.22,173.29,173.29,259.93,Cash on Delivery,Express,2,No
+ORD10079,2025-02-16,CUST0133,West,Ahmedabad,Mobile App,Electronics,Smartphone,2,25343.92,0.1,45619.06,19261.38,38522.76,7096.3,UPI,Standard,3,No
+ORD10080,2025-02-17,CUST0116,South,Hyderabad,Mobile App,Home & Kitchen,Cookware Set,4,2385.48,0.1,8587.73,1359.72,5438.88,3148.85,UPI,Standard,1,No
+ORD10081,2025-02-17,CUST0162,North,Jaipur,Website,Electronics,Monitor,2,13307.96,0.0,26615.92,9049.41,18098.82,8517.1,Cash on Delivery,Standard,2,No
+ORD10082,2025-02-18,CUST0033,North,Jaipur,Marketplace,Clothing,Jacket,1,3100.73,0.0,3100.73,1612.38,1612.38,1488.35,UPI,Standard,3,No
+ORD10083,2025-02-18,CUST0048,North,Jaipur,Website,Furniture,Study Table,2,9792.21,0.0,19584.42,6364.94,12729.88,6854.54,UPI,Standard,4,No
+ORD10084,2025-02-21,CUST0016,Central,Nagpur,Marketplace,Home & Kitchen,Mixer Grinder,4,3886.33,0.1,13990.79,2331.8,9327.2,0.0,UPI,Standard,5,Yes
+ORD10085,2025-02-21,CUST0090,North,Chandigarh,Website,Books,Business Book,2,516.52,0.25,774.78,175.62,351.24,423.54,UPI,Standard,2,No
+ORD10086,2025-02-21,CUST0140,Central,Indore,Mobile App,Clothing,T-Shirt,1,750.31,0.05,712.79,315.13,315.13,397.66,Cash on Delivery,Same Day,3,No
+ORD10087,2025-02-21,CUST0119,East,Guwahati,Mobile App,Furniture,Study Table,2,9093.3,0.05,17277.27,5910.64,11821.28,5455.99,UPI,Standard,3,No
+ORD10088,2025-02-21,CUST0153,East,Bhubaneswar,Marketplace,Home & Kitchen,Mixer Grinder,1,3851.46,0.15,3273.74,2310.88,2310.88,962.86,UPI,Express,6,No
+ORD10089,2025-02-21,CUST0007,East,Patna,Mobile App,Electronics,Monitor,3,11796.43,0.1,31850.36,8021.57,24064.71,7785.65,Credit Card,Express,1,No
+ORD10090,2025-02-22,CUST0044,South,Kochi,Mobile App,Home & Kitchen,Water Bottle,1,537.82,0.1,484.04,204.37,204.37,279.67,Credit Card,Express,7,No
+ORD10091,2025-02-22,CUST0107,Central,Raipur,Marketplace,Electronics,Smartwatch,4,6202.01,0.05,23567.64,3907.27,15629.08,7938.56,Credit Card,Standard,4,No
+ORD10092,2025-02-22,CUST0170,South,Hyderabad,Website,Furniture,Study Table,1,9726.98,0.15,8267.93,6322.54,6322.54,1945.39,Net Banking,Standard,3,No
+ORD10093,2025-02-23,CUST0121,West,Pune,Website,Electronics,Monitor,1,11820.17,0.1,10638.15,8037.72,8037.72,2600.43,UPI,Standard,2,No
+ORD10094,2025-02-24,CUST0065,North,Jaipur,Mobile App,Books,Business Book,2,559.74,0.15,951.56,190.31,380.62,570.94,Net Banking,Express,3,No
+ORD10095,2025-02-25,CUST0179,North,Chandigarh,Marketplace,Clothing,Jeans,5,1869.86,0.0,9349.3,897.53,4487.65,4861.65,UPI,Same Day,5,No
+ORD10096,2025-02-25,CUST0031,North,Chandigarh,Website,Home & Kitchen,Mixer Grinder,1,3845.54,0.1,3460.99,2307.32,2307.32,1153.67,Credit Card,Standard,3,No
+ORD10097,2025-02-25,CUST0174,North,Chandigarh,Marketplace,Electronics,Smartphone,1,24938.36,0.2,19950.69,18953.15,18953.15,997.54,Net Banking,Same Day,2,No
+ORD10098,2025-02-25,CUST0036,East,Bhubaneswar,Mobile App,Clothing,Sneakers,4,2908.3,0.25,8724.9,1599.57,6398.28,2326.62,Credit Card,Standard,2,No
+ORD10099,2025-02-26,CUST0081,North,Lucknow,Website,Home & Kitchen,Air Fryer,5,7370.41,0.1,33166.85,4938.17,24690.85,8476.0,Cash on Delivery,Standard,4,No
+ORD10100,2025-02-26,CUST0119,Central,Nagpur,Mobile App,Electronics,Smartwatch,1,6167.63,0.0,6167.63,3885.61,3885.61,2282.02,Cash on Delivery,Standard,2,No
+ORD10101,2025-02-26,CUST0156,West,Mumbai,Mobile App,Clothing,Jacket,5,3048.58,0.05,14480.75,1585.26,7926.3,6554.45,Cash on Delivery,Standard,5,No
+ORD10102,2025-02-28,CUST0138,North,Delhi,Marketplace,Furniture,Bookshelf,3,7506.5,0.1,20267.55,4954.29,14862.87,5404.68,UPI,Express,2,No
+ORD10103,2025-02-28,CUST0092,East,Patna,Mobile App,Clothing,T-Shirt,2,756.06,0.25,1134.09,317.55,635.1,498.99,UPI,Standard,2,No
+ORD10104,2025-02-28,CUST0163,North,Jaipur,Mobile App,Books,Fiction Novel,2,382.5,0.2,612.0,122.4,244.8,0.0,Debit Card,Express,4,Yes
+ORD10105,2025-03-02,CUST0063,Central,Indore,Mobile App,Clothing,Jeans,3,1934.07,0.1,5221.99,928.35,2785.05,2436.94,Net Banking,Standard,5,No
+ORD10106,2025-03-02,CUST0018,North,Chandigarh,Website,Home & Kitchen,Cookware Set,1,2466.61,0.0,2466.61,1405.97,1405.97,1060.64,UPI,Express,2,No
+ORD10107,2025-03-02,CUST0096,North,Delhi,Website,Electronics,Smartphone,4,24939.41,0.15,84793.99,18953.95,75815.8,8978.19,Credit Card,Standard,3,No
+ORD10108,2025-03-02,CUST0080,North,Chandigarh,Mobile App,Clothing,Jeans,3,1813.24,0.0,5439.72,870.36,2611.08,2828.64,Net Banking,Express,2,No
+ORD10109,2025-03-02,CUST0085,South,Kochi,Mobile App,Electronics,Smartphone,2,25085.98,0.0,50171.96,19065.34,38130.68,12041.28,UPI,Standard,3,No
+ORD10110,2025-03-02,CUST0150,South,Kochi,Marketplace,Home & Kitchen,Cookware Set,5,2472.05,0.1,11124.23,1409.07,7045.35,4078.88,Debit Card,Same Day,5,No
+ORD10111,2025-03-04,CUST0003,East,Kolkata,Website,Electronics,Keyboard,2,1395.84,0.1,2512.51,697.92,1395.84,1116.67,Net Banking,Standard,2,No
+ORD10112,2025-03-05,CUST0078,West,Pune,Marketplace,Books,Exam Guide,4,472.32,0.2,1511.42,170.04,680.16,831.26,Debit Card,Standard,4,No
+ORD10113,2025-03-05,CUST0036,South,Kochi,Website,Electronics,Smartphone,1,23913.68,0.2,19130.94,18174.4,18174.4,956.54,UPI,Express,5,No
+ORD10114,2025-03-05,CUST0178,Central,Indore,Mobile App,Electronics,Smartphone,3,23350.46,0.15,59543.67,17746.35,53239.05,6304.62,UPI,Same Day,2,No
+ORD10115,2025-03-06,CUST0069,West,Ahmedabad,Website,Home & Kitchen,Air Fryer,4,7336.7,0.0,29346.8,4915.59,19662.36,9684.44,UPI,Same Day,4,No
+ORD10116,2025-03-07,CUST0095,North,Lucknow,Marketplace,Furniture,Sofa,3,25127.36,0.05,71612.98,17589.15,52767.45,18845.53,Credit Card,Standard,4,No
+ORD10117,2025-03-07,CUST0073,Central,Indore,Website,Furniture,Bookshelf,5,7816.31,0.0,39081.55,5158.76,25793.8,13287.75,Credit Card,Standard,2,No
+ORD10118,2025-03-07,CUST0093,South,Bengaluru,Marketplace,Home & Kitchen,Cookware Set,4,2345.39,0.15,7974.33,1336.87,5347.48,2626.85,UPI,Standard,2,No
+ORD10119,2025-03-08,CUST0007,West,Ahmedabad,Marketplace,Furniture,Study Table,1,9656.38,0.1,8690.74,6276.65,6276.65,2414.09,Net Banking,Same Day,2,No
+ORD10120,2025-03-08,CUST0011,Central,Raipur,Mobile App,Furniture,Office Chair,2,6514.14,0.15,11074.04,4038.77,8077.54,2996.5,Debit Card,Same Day,4,No
+ORD10121,2025-03-08,CUST0135,West,Surat,Mobile App,Home & Kitchen,Mixer Grinder,1,3504.12,0.0,3504.12,2102.47,2102.47,1401.65,Credit Card,Standard,5,No
+ORD10122,2025-03-10,CUST0029,South,Kochi,Marketplace,Home & Kitchen,Water Bottle,3,531.52,0.1,1435.1,201.98,605.94,829.16,Debit Card,Same Day,3,No
+ORD10123,2025-03-11,CUST0178,West,Surat,Marketplace,Furniture,Office Chair,1,7225.51,0.05,6864.23,4479.82,4479.82,2384.41,Credit Card,Express,6,No
+ORD10124,2025-03-12,CUST0109,West,Pune,Mobile App,Furniture,Study Table,2,9716.52,0.1,17489.74,6315.74,12631.48,0.0,Debit Card,Standard,1,Yes
+ORD10125,2025-03-13,CUST0006,South,Bengaluru,Mobile App,Home & Kitchen,Water Bottle,2,520.92,0.2,833.47,197.95,395.9,437.57,Net Banking,Standard,6,No
+ORD10126,2025-03-13,CUST0168,East,Patna,Mobile App,Home & Kitchen,Mixer Grinder,1,3397.7,0.0,3397.7,2038.62,2038.62,1359.08,Debit Card,Express,3,No
+ORD10127,2025-03-13,CUST0037,South,Kochi,Marketplace,Clothing,Jeans,4,1780.09,0.15,6052.31,854.44,3417.76,2634.55,Cash on Delivery,Standard,6,No
+ORD10128,2025-03-14,CUST0133,North,Lucknow,Marketplace,Electronics,Smartphone,1,22799.58,0.0,22799.58,17327.68,17327.68,5471.9,UPI,Standard,5,No
+ORD10129,2025-03-14,CUST0115,West,Pune,Mobile App,Books,Business Book,2,521.37,0.15,886.33,177.27,354.54,531.79,UPI,Standard,3,No
+ORD10130,2025-03-15,CUST0082,South,Hyderabad,Website,Home & Kitchen,Mixer Grinder,1,3815.63,0.1,3434.07,2289.38,2289.38,0.0,UPI,Express,6,Yes
+ORD10131,2025-03-15,CUST0053,South,Hyderabad,Mobile App,Clothing,T-Shirt,2,769.09,0.1,1384.36,323.02,646.04,738.32,Debit Card,Standard,4,No
+ORD10132,2025-03-15,CUST0007,South,Kochi,Mobile App,Furniture,Office Chair,1,6811.8,0.0,6811.8,4223.32,4223.32,2588.48,Net Banking,Standard,3,No
+ORD10133,2025-03-20,CUST0168,East,Bhubaneswar,Mobile App,Clothing,Jacket,2,3277.69,0.1,5899.84,1704.4,3408.8,2491.04,Credit Card,Standard,6,No
+ORD10134,2025-03-23,CUST0097,East,Patna,Mobile App,Books,Business Book,2,504.59,0.0,1009.18,171.56,343.12,666.06,Credit Card,Standard,1,No
+ORD10135,2025-03-24,CUST0170,East,Guwahati,Website,Electronics,Laptop,1,51255.02,0.1,46129.52,36903.61,36903.61,9225.91,Debit Card,Standard,6,No
+ORD10136,2025-03-24,CUST0002,West,Surat,Marketplace,Home & Kitchen,Air Fryer,6,7645.29,0.0,45871.74,5122.34,30734.04,15137.7,Credit Card,Standard,4,No
+ORD10137,2025-03-25,CUST0168,West,Ahmedabad,Marketplace,Home & Kitchen,Cookware Set,1,2535.83,0.1,2282.25,1445.42,1445.42,836.83,Cash on Delivery,Standard,6,No
+ORD10138,2025-03-25,CUST0077,South,Bengaluru,Website,Furniture,Sofa,2,26280.03,0.1,47304.05,18396.02,36792.04,10512.01,Debit Card,Standard,2,No
+ORD10139,2025-03-26,CUST0081,North,Lucknow,Mobile App,Home & Kitchen,Water Bottle,1,559.66,0.15,475.71,212.67,212.67,0.0,UPI,Standard,3,Yes
+ORD10140,2025-03-26,CUST0082,North,Chandigarh,Website,Clothing,T-Shirt,1,721.32,0.15,613.12,302.95,302.95,310.17,Credit Card,Standard,6,No
+ORD10141,2025-03-27,CUST0163,North,Lucknow,Marketplace,Electronics,Monitor,2,12104.88,0.0,24209.76,8231.32,16462.64,7747.12,Debit Card,Express,3,No
+ORD10142,2025-03-28,CUST0045,East,Patna,Mobile App,Furniture,Study Table,1,9101.65,0.0,9101.65,5916.07,5916.07,3185.58,Credit Card,Standard,5,No
+ORD10143,2025-03-28,CUST0019,West,Mumbai,Mobile App,Home & Kitchen,Mixer Grinder,2,3507.77,0.1,6313.99,2104.66,4209.32,0.0,Credit Card,Standard,2,Yes
+ORD10144,2025-03-28,CUST0036,Central,Raipur,Marketplace,Electronics,Keyboard,5,1497.29,0.0,7486.45,748.64,3743.2,3743.25,Debit Card,Standard,7,No
+ORD10145,2025-03-29,CUST0153,East,Kolkata,Website,Electronics,Laptop,2,51917.61,0.1,93451.7,37380.68,74761.36,18690.34,Debit Card,Standard,4,No
+ORD10146,2025-03-29,CUST0107,East,Guwahati,Mobile App,Clothing,Sneakers,1,2919.38,0.25,2189.53,1605.66,1605.66,583.87,UPI,Standard,5,No
+ORD10147,2025-03-29,CUST0069,North,Jaipur,Marketplace,Home & Kitchen,Air Fryer,4,8007.58,0.0,32030.32,5365.08,21460.32,10570.0,Debit Card,Standard,2,No
+ORD10148,2025-03-29,CUST0058,West,Surat,Mobile App,Furniture,Office Chair,1,7109.59,0.05,6754.11,4407.95,4407.95,2346.16,Net Banking,Standard,3,No
+ORD10149,2025-03-31,CUST0021,Central,Bhopal,Website,Clothing,T-Shirt,4,719.87,0.1,2591.53,302.35,1209.4,1382.13,UPI,Express,2,No
+ORD10150,2025-03-31,CUST0082,South,Chennai,Website,Clothing,Jeans,1,1846.83,0.0,1846.83,886.48,886.48,960.35,UPI,Express,3,No
+ORD10151,2025-04-01,CUST0069,South,Kochi,Website,Home & Kitchen,Mixer Grinder,2,3395.0,0.1,6111.0,2037.0,4074.0,2037.0,Credit Card,Standard,5,No
+ORD10152,2025-04-02,CUST0066,North,Jaipur,Website,Clothing,Sneakers,3,2940.72,0.05,8381.05,1617.4,4852.2,3528.85,Cash on Delivery,Same Day,4,No
+ORD10153,2025-04-02,CUST0178,North,Delhi,Mobile App,Furniture,Office Chair,1,7194.21,0.05,6834.5,4460.41,4460.41,2374.09,Cash on Delivery,Standard,2,No
+ORD10154,2025-04-04,CUST0159,Central,Nagpur,Website,Electronics,Laptop,2,51964.21,0.0,103928.42,37414.23,74828.46,29099.96,Cash on Delivery,Standard,5,No
+ORD10155,2025-04-06,CUST0154,South,Hyderabad,Mobile App,Electronics,Headphones,2,2368.77,0.1,4263.79,1302.82,2605.64,1658.15,UPI,Standard,2,No
+ORD10156,2025-04-06,CUST0011,North,Lucknow,Marketplace,Clothing,Jacket,1,3164.29,0.05,3006.08,1645.43,1645.43,1360.65,Credit Card,Standard,2,No
+ORD10157,2025-04-07,CUST0008,Central,Bhopal,Marketplace,Furniture,Bookshelf,2,7300.39,0.0,14600.78,4818.26,9636.52,4964.26,Net Banking,Standard,4,No
+ORD10158,2025-04-08,CUST0014,West,Surat,Website,Books,Fiction Novel,1,384.82,0.0,384.82,123.14,123.14,261.68,Debit Card,Standard,3,No
+ORD10159,2025-04-08,CUST0044,North,Jaipur,Website,Electronics,Keyboard,1,1370.75,0.0,1370.75,685.38,685.38,685.37,Credit Card,Standard,3,No
+ORD10160,2025-04-09,CUST0013,North,Chandigarh,Mobile App,Electronics,Laptop,3,55639.67,0.25,125189.26,40060.56,120181.68,5007.58,UPI,Standard,5,No
+ORD10161,2025-04-10,CUST0139,Central,Bhopal,Website,Furniture,Office Chair,3,7276.64,0.05,20738.42,4511.52,13534.56,7203.86,Net Banking,Same Day,4,No
+ORD10162,2025-04-11,CUST0084,West,Pune,Mobile App,Home & Kitchen,Mixer Grinder,2,3433.33,0.15,5836.66,2060.0,4120.0,1716.66,UPI,Standard,3,No
+ORD10163,2025-04-11,CUST0049,South,Kochi,Mobile App,Home & Kitchen,Mixer Grinder,4,3549.22,0.05,13487.04,2129.53,8518.12,4968.92,UPI,Standard,2,No
+ORD10164,2025-04-11,CUST0167,East,Patna,Website,Furniture,Study Table,4,9897.07,0.0,39588.28,6433.1,25732.4,13855.88,Net Banking,Same Day,2,No
+ORD10165,2025-04-12,CUST0048,West,Ahmedabad,Marketplace,Clothing,Jeans,5,1834.09,0.0,9170.45,880.36,4401.8,4768.65,Debit Card,Standard,1,No
+ORD10166,2025-04-12,CUST0089,South,Bengaluru,Mobile App,Clothing,Jacket,1,3408.84,0.2,2727.07,1772.6,1772.6,954.47,Credit Card,Standard,2,No
+ORD10167,2025-04-12,CUST0082,North,Jaipur,Marketplace,Books,Exam Guide,4,513.18,0.1,1847.45,184.74,738.96,1108.49,Cash on Delivery,Standard,3,No
+ORD10168,2025-04-13,CUST0019,South,Bengaluru,Mobile App,Furniture,Study Table,1,8974.26,0.2,7179.41,5833.27,5833.27,1346.14,UPI,Standard,4,No
+ORD10169,2025-04-13,CUST0135,North,Lucknow,Website,Books,Exam Guide,4,472.71,0.0,1890.84,170.18,680.72,1210.12,UPI,Standard,3,No
+ORD10170,2025-04-13,CUST0053,South,Hyderabad,Mobile App,Electronics,Smartphone,1,23864.2,0.1,21477.78,18136.79,18136.79,3340.99,Net Banking,Standard,7,No
+ORD10171,2025-04-14,CUST0143,East,Patna,Mobile App,Books,Exam Guide,1,498.13,0.05,473.22,179.33,179.33,293.89,UPI,Standard,2,No
+ORD10172,2025-04-14,CUST0018,East,Patna,Website,Home & Kitchen,Water Bottle,4,564.16,0.1,2030.98,214.38,857.52,1173.46,Net Banking,Express,2,No
+ORD10173,2025-04-14,CUST0076,Central,Indore,Mobile App,Clothing,Jeans,1,1869.35,0.05,1775.88,897.29,897.29,878.59,Net Banking,Standard,2,No
+ORD10174,2025-04-15,CUST0172,Central,Nagpur,Website,Home & Kitchen,Cookware Set,2,2356.51,0.05,4477.37,1343.21,2686.42,0.0,UPI,Express,6,Yes
+ORD10175,2025-04-16,CUST0088,West,Pune,Marketplace,Furniture,Office Chair,2,6888.67,0.05,13088.47,4270.98,8541.96,4546.51,Net Banking,Standard,1,No
+ORD10176,2025-04-16,CUST0005,North,Jaipur,Website,Furniture,Study Table,1,9632.13,0.0,9632.13,6260.88,6260.88,3371.25,UPI,Same Day,2,No
+ORD10177,2025-04-16,CUST0038,South,Chennai,Website,Books,Business Book,1,525.05,0.1,472.54,178.52,178.52,294.02,Net Banking,Standard,3,No
+ORD10178,2025-04-17,CUST0001,Central,Bhopal,Mobile App,Furniture,Bookshelf,2,7228.84,0.0,14457.68,4771.03,9542.06,0.0,UPI,Express,5,Yes
+ORD10179,2025-04-18,CUST0005,West,Surat,Mobile App,Electronics,Smartphone,1,23348.6,0.15,19846.31,17744.94,17744.94,2101.37,Net Banking,Standard,3,No
+ORD10180,2025-04-18,CUST0012,North,Jaipur,Mobile App,Home & Kitchen,Water Bottle,1,585.25,0.05,555.99,222.4,222.4,333.59,UPI,Express,4,No
+ORD10181,2025-04-19,CUST0055,East,Kolkata,Mobile App,Furniture,Bookshelf,1,7207.44,0.05,6847.07,4756.91,4756.91,2090.16,UPI,Standard,5,No
+ORD10182,2025-04-20,CUST0062,North,Chandigarh,Mobile App,Electronics,Smartphone,1,25876.95,0.15,21995.41,19666.48,19666.48,0.0,UPI,Express,3,Yes
+ORD10183,2025-04-20,CUST0179,North,Jaipur,Mobile App,Clothing,T-Shirt,1,718.01,0.0,718.01,301.56,301.56,416.45,Net Banking,Standard,6,No
+ORD10184,2025-04-20,CUST0166,South,Bengaluru,Mobile App,Clothing,Sneakers,1,2997.32,0.05,2847.45,1648.53,1648.53,1198.92,Credit Card,Same Day,2,No
+ORD10185,2025-04-21,CUST0013,South,Chennai,Mobile App,Clothing,T-Shirt,5,725.79,0.0,3628.95,304.83,1524.15,2104.8,Cash on Delivery,Standard,1,No
+ORD10186,2025-04-21,CUST0035,West,Ahmedabad,Mobile App,Home & Kitchen,Air Fryer,4,7972.1,0.15,27105.14,5341.31,21365.24,5739.9,Cash on Delivery,Express,3,No
+ORD10187,2025-04-21,CUST0029,West,Pune,Mobile App,Books,Business Book,1,523.84,0.1,471.46,178.11,178.11,293.35,Credit Card,Standard,4,No
+ORD10188,2025-04-22,CUST0176,West,Surat,Mobile App,Clothing,Jacket,3,3248.8,0.1,8771.76,1689.38,5068.14,3703.62,UPI,Standard,4,No
+ORD10189,2025-04-23,CUST0040,North,Jaipur,Marketplace,Clothing,T-Shirt,3,767.31,0.15,1956.64,322.27,966.81,989.83,Credit Card,Standard,4,No
+ORD10190,2025-04-24,CUST0041,South,Bengaluru,Website,Electronics,Monitor,1,12403.42,0.0,12403.42,8434.33,8434.33,3969.09,UPI,Standard,5,No
+ORD10191,2025-04-24,CUST0145,South,Kochi,Marketplace,Home & Kitchen,Water Bottle,1,590.85,0.1,531.76,224.52,224.52,307.24,Cash on Delivery,Standard,4,No
+ORD10192,2025-04-24,CUST0108,North,Chandigarh,Website,Home & Kitchen,Air Fryer,2,8077.85,0.0,16155.7,5412.16,10824.32,5331.38,UPI,Express,6,No
+ORD10193,2025-04-25,CUST0084,East,Guwahati,Website,Clothing,Sneakers,2,2669.93,0.0,5339.86,1468.46,2936.92,2402.94,UPI,Express,4,No
+ORD10194,2025-04-25,CUST0046,North,Lucknow,Marketplace,Clothing,T-Shirt,1,800.78,0.1,720.7,336.33,336.33,384.37,Cash on Delivery,Same Day,4,No
+ORD10195,2025-04-26,CUST0003,West,Ahmedabad,Mobile App,Clothing,Jacket,5,3358.1,0.1,15111.45,1746.21,8731.05,6380.4,Credit Card,Standard,3,No
+ORD10196,2025-04-26,CUST0020,South,Hyderabad,Mobile App,Clothing,Jeans,1,1735.58,0.25,1301.68,833.08,833.08,468.6,Credit Card,Standard,7,No
+ORD10197,2025-04-26,CUST0005,South,Bengaluru,Mobile App,Clothing,Sneakers,1,2644.15,0.05,2511.94,1454.28,1454.28,1057.66,Debit Card,Express,4,No
+ORD10198,2025-04-27,CUST0029,North,Lucknow,Mobile App,Electronics,Headphones,3,2072.87,0.25,4663.96,1140.08,3420.24,1243.72,Net Banking,Express,4,No
+ORD10199,2025-04-27,CUST0167,Central,Bhopal,Website,Electronics,Laptop,1,49438.67,0.15,42022.87,35595.84,35595.84,6427.03,Credit Card,Standard,2,No
+ORD10200,2025-04-27,CUST0169,South,Kochi,Mobile App,Home & Kitchen,Cookware Set,4,2297.8,0.1,8272.08,1309.75,5239.0,3033.08,UPI,Same Day,7,No
+ORD10201,2025-04-28,CUST0083,South,Kochi,Website,Clothing,Jacket,3,3072.58,0.0,9217.74,1597.74,4793.22,4424.52,Debit Card,Standard,6,No
+ORD10202,2025-04-28,CUST0164,East,Guwahati,Marketplace,Home & Kitchen,Water Bottle,1,532.21,0.1,478.99,202.24,202.24,276.75,Cash on Delivery,Express,2,No
+ORD10203,2025-04-28,CUST0077,Central,Nagpur,Marketplace,Clothing,T-Shirt,2,735.3,0.05,1397.07,308.83,617.66,779.41,Credit Card,Standard,4,No
+ORD10204,2025-04-29,CUST0048,South,Bengaluru,Marketplace,Furniture,Bookshelf,1,7258.3,0.15,6169.56,4790.48,4790.48,1379.08,Credit Card,Express,6,No
+ORD10205,2025-05-01,CUST0120,West,Pune,Marketplace,Home & Kitchen,Mixer Grinder,4,3595.76,0.25,10787.28,2157.46,8629.84,2157.44,Credit Card,Express,3,No
+ORD10206,2025-05-01,CUST0110,North,Delhi,Marketplace,Electronics,Monitor,4,12439.65,0.05,47270.67,8458.96,33835.84,13434.83,Net Banking,Standard,4,No
+ORD10207,2025-05-02,CUST0081,East,Patna,Mobile App,Clothing,Jacket,2,3268.74,0.05,6210.61,1699.74,3399.48,2811.13,Net Banking,Standard,3,No
+ORD10208,2025-05-02,CUST0030,Central,Raipur,Mobile App,Electronics,Keyboard,2,1460.88,0.05,2775.67,730.44,1460.88,1314.79,UPI,Express,3,No
+ORD10209,2025-05-03,CUST0158,Central,Nagpur,Mobile App,Books,Business Book,1,491.14,0.15,417.47,166.99,166.99,250.48,Debit Card,Express,3,No
+ORD10210,2025-05-03,CUST0149,West,Mumbai,Website,Furniture,Sofa,4,25060.23,0.0,100240.92,17542.16,70168.64,30072.28,UPI,Same Day,5,No
+ORD10211,2025-05-04,CUST0179,South,Kochi,Website,Clothing,Jacket,1,3237.51,0.1,2913.76,1683.51,1683.51,1230.25,Credit Card,Standard,5,No
+ORD10212,2025-05-06,CUST0144,North,Delhi,Mobile App,Furniture,Sofa,4,25527.48,0.0,102109.92,17869.24,71476.96,30632.96,UPI,Standard,4,No
+ORD10213,2025-05-07,CUST0017,West,Surat,Website,Clothing,Sneakers,4,2931.81,0.0,11727.24,1612.5,6450.0,5277.24,UPI,Express,3,No
+ORD10214,2025-05-07,CUST0103,South,Hyderabad,Mobile App,Home & Kitchen,Mixer Grinder,4,3828.57,0.0,15314.28,2297.14,9188.56,6125.72,Debit Card,Express,4,No
+ORD10215,2025-05-10,CUST0057,Central,Bhopal,Website,Electronics,Monitor,1,12529.21,0.2,10023.37,8519.86,8519.86,1503.51,Cash on Delivery,Express,5,No
+ORD10216,2025-05-11,CUST0017,North,Lucknow,Website,Home & Kitchen,Water Bottle,1,556.58,0.1,500.92,211.5,211.5,289.42,UPI,Standard,3,No
+ORD10217,2025-05-13,CUST0124,North,Delhi,Marketplace,Clothing,T-Shirt,2,745.47,0.2,1192.75,313.1,626.2,566.55,Debit Card,Standard,5,No
+ORD10218,2025-05-13,CUST0050,West,Mumbai,Website,Furniture,Bookshelf,3,8098.14,0.15,20650.26,5344.77,16034.31,4615.95,Debit Card,Standard,3,No
+ORD10219,2025-05-13,CUST0030,West,Pune,Website,Electronics,Smartwatch,1,6741.09,0.2,5392.87,4246.89,4246.89,0.0,Credit Card,Standard,4,Yes
+ORD10220,2025-05-14,CUST0150,Central,Raipur,Website,Electronics,Headphones,3,2362.41,0.0,7087.23,1299.33,3897.99,3189.24,Credit Card,Express,5,No
+ORD10221,2025-05-14,CUST0084,South,Bengaluru,Website,Furniture,Bookshelf,4,7725.33,0.1,27811.19,5098.72,20394.88,7416.31,Credit Card,Standard,5,No
+ORD10222,2025-05-15,CUST0050,South,Bengaluru,Mobile App,Electronics,Headphones,1,2139.63,0.1,1925.67,1176.8,1176.8,0.0,Credit Card,Express,5,Yes
+ORD10223,2025-05-16,CUST0170,South,Bengaluru,Website,Home & Kitchen,Cookware Set,3,2507.26,0.05,7145.69,1429.14,4287.42,2858.27,Credit Card,Standard,2,No
+ORD10224,2025-05-16,CUST0166,North,Delhi,Website,Furniture,Study Table,2,8694.65,0.2,13911.44,5651.52,11303.04,2608.4,UPI,Standard,2,No
+ORD10225,2025-05-16,CUST0096,South,Bengaluru,Website,Furniture,Study Table,1,8768.51,0.0,8768.51,5699.53,5699.53,3068.98,Credit Card,Standard,1,No
+ORD10226,2025-05-17,CUST0073,North,Delhi,Marketplace,Electronics,Smartwatch,1,6672.07,0.25,5004.05,4203.4,4203.4,800.65,UPI,Same Day,4,No
+ORD10227,2025-05-17,CUST0168,South,Hyderabad,Marketplace,Furniture,Study Table,1,9136.31,0.25,6852.23,5938.6,5938.6,913.63,UPI,Same Day,4,No
+ORD10228,2025-05-17,CUST0141,North,Chandigarh,Mobile App,Clothing,Jacket,3,3077.43,0.05,8770.68,1600.26,4800.78,3969.9,UPI,Express,1,No
+ORD10229,2025-05-19,CUST0011,North,Lucknow,Website,Clothing,Jacket,2,3271.49,0.1,5888.68,1701.17,3402.34,2486.34,Debit Card,Express,4,No
+ORD10230,2025-05-20,CUST0179,West,Mumbai,Marketplace,Furniture,Sofa,1,25330.44,0.0,25330.44,17731.31,17731.31,0.0,UPI,Same Day,3,Yes
+ORD10231,2025-05-22,CUST0144,South,Hyderabad,Mobile App,Furniture,Bookshelf,5,7211.26,0.2,28845.04,4759.43,23797.15,5047.89,Cash on Delivery,Standard,3,No
+ORD10232,2025-05-24,CUST0061,North,Jaipur,Mobile App,Electronics,Laptop,5,55940.1,0.15,237745.42,40276.87,201384.35,36361.07,UPI,Standard,3,No
+ORD10233,2025-05-26,CUST0085,East,Patna,Mobile App,Electronics,Smartphone,3,25686.8,0.0,77060.4,19521.97,58565.91,18494.49,Debit Card,Express,4,No
+ORD10234,2025-05-27,CUST0038,East,Patna,Website,Electronics,Smartwatch,1,6170.38,0.1,5553.34,3887.34,3887.34,1666.0,Credit Card,Standard,5,No
+ORD10235,2025-05-28,CUST0099,West,Pune,Marketplace,Furniture,Sofa,2,26824.61,0.05,50966.76,18777.23,37554.46,13412.3,UPI,Same Day,4,No
+ORD10236,2025-05-29,CUST0088,West,Surat,Marketplace,Electronics,Smartphone,3,22932.12,0.1,61916.72,17428.41,52285.23,0.0,UPI,Express,4,Yes
+ORD10237,2025-05-30,CUST0171,South,Bengaluru,Mobile App,Home & Kitchen,Water Bottle,1,535.07,0.05,508.32,203.33,203.33,304.99,Credit Card,Express,3,No
+ORD10238,2025-05-30,CUST0024,South,Hyderabad,Marketplace,Home & Kitchen,Mixer Grinder,2,3782.11,0.05,7186.01,2269.27,4538.54,0.0,UPI,Standard,4,Yes
+ORD10239,2025-05-30,CUST0115,North,Lucknow,Mobile App,Electronics,Monitor,1,13088.27,0.2,10470.62,8900.02,8900.02,1570.6,Cash on Delivery,Express,4,No
+ORD10240,2025-05-30,CUST0152,South,Chennai,Website,Books,Exam Guide,1,503.81,0.1,453.43,181.37,181.37,272.06,Debit Card,Standard,3,No
+ORD10241,2025-05-31,CUST0045,East,Patna,Mobile App,Furniture,Office Chair,4,6816.62,0.05,25903.16,4226.3,16905.2,8997.96,Debit Card,Standard,1,No
+ORD10242,2025-06-01,CUST0041,West,Mumbai,Website,Home & Kitchen,Water Bottle,4,542.99,0.2,1737.57,206.34,825.36,912.21,UPI,Standard,4,No
+ORD10243,2025-06-01,CUST0057,West,Mumbai,Marketplace,Home & Kitchen,Air Fryer,1,7929.12,0.05,7532.66,5312.51,5312.51,2220.15,Cash on Delivery,Express,7,No
+ORD10244,2025-06-02,CUST0053,North,Lucknow,Mobile App,Electronics,Headphones,2,2120.34,0.0,4240.68,1166.19,2332.38,1908.3,Cash on Delivery,Standard,4,No
+ORD10245,2025-06-02,CUST0034,South,Kochi,Mobile App,Clothing,Jeans,5,1756.31,0.05,8342.47,843.03,4215.15,4127.32,Credit Card,Express,2,No
+ORD10246,2025-06-02,CUST0046,South,Chennai,Mobile App,Electronics,Keyboard,1,1380.93,0.05,1311.88,690.47,690.47,621.41,UPI,Standard,4,No
+ORD10247,2025-06-02,CUST0163,Central,Bhopal,Mobile App,Furniture,Office Chair,1,7078.74,0.0,7078.74,4388.82,4388.82,2689.92,UPI,Express,3,No
+ORD10248,2025-06-05,CUST0061,North,Delhi,Website,Books,Business Book,1,535.36,0.15,455.06,182.02,182.02,273.04,Net Banking,Express,4,No
+ORD10249,2025-06-06,CUST0034,South,Chennai,Marketplace,Electronics,Headphones,1,2085.53,0.0,2085.53,1147.04,1147.04,938.49,Cash on Delivery,Standard,2,No
+ORD10250,2025-06-07,CUST0101,East,Guwahati,Mobile App,Clothing,Jacket,1,3042.33,0.0,3042.33,1582.01,1582.01,1460.32,Debit Card,Same Day,4,No
+ORD10251,2025-06-07,CUST0066,North,Chandigarh,Website,Home & Kitchen,Air Fryer,1,8355.22,0.1,7519.7,5598.0,5598.0,1921.7,UPI,Standard,2,No
+ORD10252,2025-06-08,CUST0047,Central,Nagpur,Mobile App,Electronics,Keyboard,1,1321.26,0.0,1321.26,660.63,660.63,660.63,Debit Card,Express,2,No
+ORD10253,2025-06-08,CUST0138,North,Chandigarh,Website,Books,Fiction Novel,5,391.75,0.2,1567.0,125.36,626.8,940.2,UPI,Standard,2,No
+ORD10254,2025-06-08,CUST0014,South,Bengaluru,Website,Home & Kitchen,Mixer Grinder,3,3457.8,0.1,9336.06,2074.68,6224.04,3112.02,UPI,Standard,3,No
+ORD10255,2025-06-08,CUST0126,West,Mumbai,Mobile App,Home & Kitchen,Cookware Set,1,2483.53,0.15,2111.0,1415.61,1415.61,695.39,Credit Card,Express,2,No
+ORD10256,2025-06-08,CUST0129,North,Chandigarh,Mobile App,Electronics,Monitor,1,12248.51,0.2,9798.81,8328.99,8328.99,1469.82,Net Banking,Standard,3,No
+ORD10257,2025-06-08,CUST0063,North,Jaipur,Mobile App,Clothing,Jeans,3,1811.09,0.2,4346.62,869.32,2607.96,1738.66,UPI,Standard,1,No
+ORD10258,2025-06-09,CUST0012,North,Delhi,Website,Furniture,Sofa,2,24728.71,0.0,49457.42,17310.1,34620.2,14837.22,Credit Card,Standard,2,No
+ORD10259,2025-06-09,CUST0026,West,Mumbai,Mobile App,Books,Business Book,5,535.51,0.1,2409.8,182.07,910.35,1499.45,Net Banking,Express,4,No
+ORD10260,2025-06-10,CUST0007,North,Delhi,Mobile App,Clothing,Jeans,1,1715.75,0.0,1715.75,823.56,823.56,892.19,Debit Card,Express,3,No
+ORD10261,2025-06-10,CUST0105,South,Bengaluru,Website,Home & Kitchen,Air Fryer,2,8387.2,0.1,15096.96,5619.42,11238.84,3858.12,Credit Card,Standard,6,No
+ORD10262,2025-06-10,CUST0146,South,Kochi,Marketplace,Books,Business Book,3,493.31,0.0,1479.93,167.73,503.19,0.0,UPI,Standard,4,Yes
+ORD10263,2025-06-11,CUST0012,East,Patna,Mobile App,Electronics,Headphones,3,2094.35,0.0,6283.05,1151.89,3455.67,2827.38,Credit Card,Standard,5,No
+ORD10264,2025-06-11,CUST0082,West,Pune,Website,Furniture,Bookshelf,4,7284.19,0.1,26223.08,4807.57,19230.28,6992.8,UPI,Standard,3,No
+ORD10265,2025-06-12,CUST0053,East,Kolkata,Mobile App,Books,Exam Guide,2,506.42,0.05,962.2,182.31,364.62,597.58,Credit Card,Standard,5,No
+ORD10266,2025-06-12,CUST0169,West,Pune,Mobile App,Furniture,Bookshelf,1,7090.66,0.0,7090.66,4679.84,4679.84,2410.82,Credit Card,Standard,4,No
+ORD10267,2025-06-13,CUST0063,West,Mumbai,Website,Furniture,Office Chair,2,6691.59,0.1,12044.86,4148.79,8297.58,3747.28,Debit Card,Express,3,No
+ORD10268,2025-06-13,CUST0006,North,Jaipur,Marketplace,Home & Kitchen,Water Bottle,1,549.67,0.1,494.7,208.87,208.87,0.0,Credit Card,Same Day,5,Yes
+ORD10269,2025-06-14,CUST0037,Central,Nagpur,Mobile App,Clothing,Jacket,3,3431.15,0.1,9264.11,1784.2,5352.6,3911.51,UPI,Standard,7,No
+ORD10270,2025-06-14,CUST0090,West,Surat,Mobile App,Books,Programming Book,1,673.97,0.0,673.97,235.89,235.89,438.08,Net Banking,Standard,6,No
+ORD10271,2025-06-14,CUST0046,West,Pune,Website,Clothing,Jeans,2,1858.03,0.0,3716.06,891.85,1783.7,1932.36,UPI,Standard,2,No
+ORD10272,2025-06-15,CUST0122,West,Mumbai,Mobile App,Electronics,Monitor,4,12348.97,0.2,39516.7,8397.3,33589.2,5927.5,UPI,Standard,6,No
+ORD10273,2025-06-16,CUST0102,Central,Nagpur,Website,Home & Kitchen,Air Fryer,2,7602.71,0.25,11404.07,5093.82,10187.64,0.0,UPI,Standard,1,Yes
+ORD10274,2025-06-16,CUST0169,South,Kochi,Website,Electronics,Monitor,1,13288.2,0.05,12623.79,9035.98,9035.98,3587.81,Debit Card,Express,4,No
+ORD10275,2025-06-16,CUST0007,East,Bhubaneswar,Mobile App,Electronics,Laptop,6,55705.48,0.15,284097.95,40107.95,240647.7,43450.25,Net Banking,Standard,5,No
+ORD10276,2025-06-17,CUST0143,South,Hyderabad,Mobile App,Home & Kitchen,Mixer Grinder,3,3535.83,0.1,9546.74,2121.5,6364.5,3182.24,Credit Card,Same Day,3,No
+ORD10277,2025-06-17,CUST0149,East,Kolkata,Mobile App,Furniture,Sofa,4,26494.04,0.2,84780.93,18545.83,74183.32,10597.61,Net Banking,Express,4,No
+ORD10278,2025-06-18,CUST0103,West,Surat,Website,Home & Kitchen,Air Fryer,1,7974.39,0.1,7176.95,5342.84,5342.84,0.0,Debit Card,Express,4,Yes
+ORD10279,2025-06-18,CUST0154,West,Ahmedabad,Mobile App,Furniture,Study Table,2,8648.83,0.1,15567.89,5621.74,11243.48,4324.41,Credit Card,Express,5,No
+ORD10280,2025-06-18,CUST0013,South,Hyderabad,Website,Books,Fiction Novel,3,408.87,0.25,919.96,130.84,392.52,527.44,Debit Card,Express,5,No
+ORD10281,2025-06-19,CUST0020,East,Guwahati,Mobile App,Home & Kitchen,Water Bottle,2,550.29,0.1,990.52,209.11,418.22,572.3,Net Banking,Standard,1,No
+ORD10282,2025-06-20,CUST0132,East,Patna,Marketplace,Electronics,Laptop,3,50542.0,0.15,128882.1,36390.24,109170.72,19711.38,UPI,Standard,6,No
+ORD10283,2025-06-20,CUST0085,South,Bengaluru,Website,Furniture,Bookshelf,2,7170.17,0.25,10755.26,4732.31,9464.62,1290.64,Credit Card,Express,4,No
+ORD10284,2025-06-20,CUST0053,West,Surat,Website,Clothing,Jeans,5,1821.61,0.1,8197.24,874.37,4371.85,3825.39,Cash on Delivery,Standard,5,No
+ORD10285,2025-06-21,CUST0151,Central,Indore,Mobile App,Clothing,Jacket,1,3070.92,0.15,2610.28,1596.88,1596.88,1013.4,UPI,Standard,5,No
+ORD10286,2025-06-21,CUST0021,West,Pune,Mobile App,Electronics,Smartphone,3,23909.71,0.15,60969.76,18171.38,54514.14,6455.62,Net Banking,Same Day,5,No
+ORD10287,2025-06-21,CUST0060,South,Hyderabad,Marketplace,Home & Kitchen,Mixer Grinder,3,3406.38,0.0,10219.14,2043.83,6131.49,4087.65,Net Banking,Express,3,No
+ORD10288,2025-06-22,CUST0065,North,Lucknow,Website,Clothing,Jeans,1,1693.01,0.2,1354.41,812.64,812.64,541.77,UPI,Standard,3,No
+ORD10289,2025-06-22,CUST0109,East,Kolkata,Website,Books,Exam Guide,3,461.93,0.05,1316.5,166.29,498.87,817.63,Debit Card,Same Day,3,No
+ORD10290,2025-06-23,CUST0140,West,Pune,Mobile App,Clothing,Sneakers,4,2883.95,0.1,10382.22,1586.17,6344.68,4037.54,Cash on Delivery,Standard,4,No
+ORD10291,2025-06-23,CUST0039,North,Jaipur,Website,Home & Kitchen,Mixer Grinder,3,3523.39,0.1,9513.15,2114.03,6342.09,0.0,UPI,Express,5,Yes
+ORD10292,2025-06-26,CUST0091,South,Chennai,Website,Electronics,Headphones,4,2132.74,0.05,8104.41,1173.01,4692.04,3412.37,UPI,Standard,3,No
+ORD10293,2025-06-27,CUST0039,Central,Bhopal,Website,Electronics,Smartphone,4,24842.95,0.2,79497.44,18880.64,75522.56,3974.88,UPI,Standard,3,No
+ORD10294,2025-06-28,CUST0158,South,Chennai,Website,Clothing,Jacket,1,3362.22,0.05,3194.11,1748.35,1748.35,1445.76,Credit Card,Standard,5,No
+ORD10295,2025-06-29,CUST0088,North,Lucknow,Website,Furniture,Bookshelf,1,7415.41,0.0,7415.41,4894.17,4894.17,2521.24,Credit Card,Standard,4,No
+ORD10296,2025-06-29,CUST0076,East,Patna,Website,Home & Kitchen,Mixer Grinder,2,3407.88,0.05,6474.97,2044.73,4089.46,0.0,Net Banking,Standard,4,Yes
+ORD10297,2025-06-29,CUST0060,North,Chandigarh,Mobile App,Electronics,Monitor,3,13034.84,0.05,37149.29,8863.69,26591.07,10558.22,Cash on Delivery,Express,5,No
+ORD10298,2025-06-30,CUST0141,West,Surat,Marketplace,Home & Kitchen,Water Bottle,5,566.15,0.05,2689.21,215.14,1075.7,1613.51,Credit Card,Express,7,No
+ORD10299,2025-06-30,CUST0137,South,Kochi,Website,Home & Kitchen,Mixer Grinder,5,3673.06,0.2,14692.24,2203.84,11019.2,3673.04,Cash on Delivery,Standard,4,No
+ORD10300,2025-06-30,CUST0138,South,Bengaluru,Marketplace,Electronics,Keyboard,1,1416.11,0.15,1203.69,708.05,708.05,495.64,UPI,Express,2,No
+ORD10301,2025-07-01,CUST0082,North,Jaipur,Website,Clothing,Sneakers,3,2766.78,0.05,7885.32,1521.73,4565.19,3320.13,Cash on Delivery,Standard,7,No
+ORD10302,2025-07-01,CUST0067,North,Chandigarh,Marketplace,Electronics,Smartphone,1,24282.18,0.15,20639.85,18454.46,18454.46,2185.39,Debit Card,Express,4,No
+ORD10303,2025-07-02,CUST0089,West,Pune,Marketplace,Home & Kitchen,Cookware Set,3,2510.7,0.0,7532.1,1431.1,4293.3,3238.8,Net Banking,Standard,2,No
+ORD10304,2025-07-02,CUST0019,Central,Nagpur,Website,Books,Fiction Novel,1,394.34,0.05,374.62,126.19,126.19,248.43,UPI,Standard,4,No
+ORD10305,2025-07-02,CUST0075,West,Surat,Website,Home & Kitchen,Air Fryer,1,7557.64,0.0,7557.64,5063.62,5063.62,2494.02,UPI,Standard,4,No
+ORD10306,2025-07-02,CUST0015,Central,Indore,Mobile App,Home & Kitchen,Air Fryer,2,7947.97,0.0,15895.94,5325.14,10650.28,0.0,Credit Card,Standard,4,Yes
+ORD10307,2025-07-02,CUST0113,West,Ahmedabad,Marketplace,Home & Kitchen,Cookware Set,2,2498.91,0.0,4997.82,1424.38,2848.76,2149.06,UPI,Standard,4,No
+ORD10308,2025-07-04,CUST0065,West,Ahmedabad,Website,Furniture,Study Table,2,9214.53,0.05,17507.61,5989.44,11978.88,5528.73,Net Banking,Standard,4,No
+ORD10309,2025-07-04,CUST0173,West,Surat,Website,Clothing,T-Shirt,2,779.07,0.15,1324.42,327.21,654.42,670.0,Credit Card,Standard,3,No
+ORD10310,2025-07-04,CUST0002,East,Bhubaneswar,Mobile App,Electronics,Headphones,3,2285.52,0.05,6513.73,1257.04,3771.12,2742.61,UPI,Standard,6,No
+ORD10311,2025-07-04,CUST0047,South,Chennai,Marketplace,Clothing,T-Shirt,2,743.92,0.05,1413.45,312.45,624.9,788.55,UPI,Standard,3,No
+ORD10312,2025-07-05,CUST0105,Central,Raipur,Website,Electronics,Laptop,2,55538.28,0.15,94415.08,39987.56,79975.12,14439.96,Cash on Delivery,Standard,5,No
+ORD10313,2025-07-07,CUST0026,Central,Nagpur,Mobile App,Electronics,Monitor,3,12665.54,0.1,34196.96,8612.57,25837.71,8359.25,UPI,Express,2,No
+ORD10314,2025-07-07,CUST0125,North,Chandigarh,Mobile App,Home & Kitchen,Mixer Grinder,3,3572.68,0.1,9646.24,2143.61,6430.83,3215.41,Net Banking,Express,4,No
+ORD10315,2025-07-08,CUST0070,East,Kolkata,Website,Home & Kitchen,Cookware Set,2,2430.28,0.05,4617.53,1385.26,2770.52,1847.01,Credit Card,Express,5,No
+ORD10316,2025-07-09,CUST0043,Central,Nagpur,Mobile App,Electronics,Headphones,2,2323.22,0.1,4181.8,1277.77,2555.54,1626.26,Credit Card,Same Day,1,No
+ORD10317,2025-07-10,CUST0062,East,Kolkata,Mobile App,Electronics,Headphones,2,2096.71,0.1,3774.08,1153.19,2306.38,0.0,UPI,Standard,2,Yes
+ORD10318,2025-07-10,CUST0009,North,Lucknow,Website,Electronics,Smartwatch,4,6497.13,0.05,24689.09,4093.19,16372.76,8316.33,Debit Card,Same Day,7,No
+ORD10319,2025-07-11,CUST0072,Central,Bhopal,Mobile App,Electronics,Laptop,1,53938.13,0.0,53938.13,38835.45,38835.45,15102.68,UPI,Standard,2,No
+ORD10320,2025-07-12,CUST0124,North,Jaipur,Website,Books,Business Book,1,503.14,0.1,452.83,171.07,171.07,0.0,UPI,Standard,4,Yes
+ORD10321,2025-07-13,CUST0105,North,Lucknow,Marketplace,Furniture,Office Chair,1,6460.39,0.05,6137.37,4005.44,4005.44,2131.93,Cash on Delivery,Standard,7,No
+ORD10322,2025-07-13,CUST0049,North,Jaipur,Mobile App,Furniture,Study Table,1,8770.66,0.0,8770.66,5700.93,5700.93,3069.73,UPI,Standard,5,No
+ORD10323,2025-07-14,CUST0034,South,Bengaluru,Marketplace,Clothing,Jacket,2,3080.39,0.0,6160.78,1601.8,3203.6,2957.18,UPI,Standard,1,No
+ORD10324,2025-07-15,CUST0132,East,Guwahati,Marketplace,Electronics,Monitor,2,13012.22,0.0,26024.44,8848.31,17696.62,8327.82,UPI,Standard,6,No
+ORD10325,2025-07-17,CUST0087,West,Surat,Mobile App,Clothing,Jacket,4,3167.07,0.1,11401.45,1646.88,6587.52,4813.93,UPI,Standard,3,No
+ORD10326,2025-07-17,CUST0062,South,Bengaluru,Website,Home & Kitchen,Water Bottle,2,527.42,0.15,896.61,200.42,400.84,495.77,UPI,Standard,3,No
+ORD10327,2025-07-18,CUST0121,West,Pune,Mobile App,Books,Programming Book,2,686.37,0.05,1304.1,240.23,480.46,823.64,Cash on Delivery,Standard,5,No
+ORD10328,2025-07-18,CUST0139,West,Pune,Website,Electronics,Smartwatch,2,6828.12,0.0,13656.24,4301.72,8603.44,5052.8,Cash on Delivery,Express,4,No
+ORD10329,2025-07-19,CUST0006,South,Chennai,Website,Electronics,Laptop,2,53058.61,0.1,95505.5,38202.2,76404.4,19101.1,Credit Card,Standard,4,No
+ORD10330,2025-07-19,CUST0079,East,Kolkata,Marketplace,Books,Business Book,2,494.13,0.1,889.43,168.0,336.0,553.43,Debit Card,Standard,2,No
+ORD10331,2025-07-19,CUST0112,South,Kochi,Marketplace,Clothing,T-Shirt,3,735.98,0.2,1766.35,309.11,927.33,839.02,UPI,Standard,2,No
+ORD10332,2025-07-19,CUST0157,West,Ahmedabad,Website,Books,Fiction Novel,2,401.24,0.05,762.36,128.4,256.8,505.56,Debit Card,Standard,5,No
+ORD10333,2025-07-22,CUST0172,South,Hyderabad,Mobile App,Clothing,Jacket,3,3180.59,0.2,7633.42,1653.91,4961.73,2671.69,Credit Card,Standard,5,No
+ORD10334,2025-07-22,CUST0031,West,Surat,Mobile App,Clothing,Sneakers,2,2831.65,0.1,5096.97,1557.41,3114.82,0.0,Net Banking,Standard,3,Yes
+ORD10335,2025-07-22,CUST0069,East,Bhubaneswar,Website,Electronics,Laptop,2,49107.43,0.0,98214.86,35357.35,70714.7,27500.16,Credit Card,Standard,4,No
+ORD10336,2025-07-22,CUST0095,East,Guwahati,Website,Clothing,Jeans,1,1709.91,0.2,1367.93,820.76,820.76,547.17,Credit Card,Standard,3,No
+ORD10337,2025-07-22,CUST0004,West,Mumbai,Website,Electronics,Keyboard,2,1406.07,0.1,2530.93,703.03,1406.06,1124.87,Cash on Delivery,Express,5,No
+ORD10338,2025-07-22,CUST0175,East,Guwahati,Marketplace,Books,Fiction Novel,3,395.81,0.2,949.94,126.66,379.98,569.96,Credit Card,Express,2,No
+ORD10339,2025-07-23,CUST0089,North,Lucknow,Website,Electronics,Smartwatch,1,6612.65,0.15,5620.75,4165.97,4165.97,1454.78,Credit Card,Standard,6,No
+ORD10340,2025-07-24,CUST0097,North,Jaipur,Website,Electronics,Smartphone,3,24624.48,0.0,73873.44,18714.6,56143.8,17729.64,UPI,Express,2,No
+ORD10341,2025-07-26,CUST0081,West,Pune,Mobile App,Furniture,Office Chair,1,6568.62,0.1,5911.76,4072.54,4072.54,1839.22,Cash on Delivery,Standard,2,No
+ORD10342,2025-07-26,CUST0125,South,Chennai,Marketplace,Electronics,Laptop,1,53271.33,0.2,42617.06,38355.36,38355.36,4261.7,UPI,Standard,5,No
+ORD10343,2025-07-26,CUST0031,West,Ahmedabad,Mobile App,Electronics,Monitor,2,12689.75,0.2,20303.6,8629.03,17258.06,3045.54,Net Banking,Express,3,No
+ORD10344,2025-07-27,CUST0003,South,Kochi,Mobile App,Home & Kitchen,Air Fryer,1,8205.82,0.0,8205.82,5497.9,5497.9,2707.92,UPI,Standard,1,No
+ORD10345,2025-07-27,CUST0173,North,Jaipur,Mobile App,Furniture,Bookshelf,1,7982.07,0.2,6385.66,5268.17,5268.17,1117.49,Debit Card,Express,3,No
+ORD10346,2025-07-28,CUST0170,West,Surat,Mobile App,Home & Kitchen,Water Bottle,6,579.13,0.05,3301.04,220.07,1320.42,1980.62,UPI,Standard,3,No
+ORD10347,2025-07-28,CUST0064,West,Mumbai,Marketplace,Electronics,Smartwatch,2,6925.91,0.0,13851.82,4363.32,8726.64,5125.18,UPI,Same Day,4,No
+ORD10348,2025-07-29,CUST0148,North,Jaipur,Mobile App,Electronics,Laptop,2,51813.57,0.15,88083.07,37305.77,74611.54,13471.53,Credit Card,Standard,4,No
+ORD10349,2025-07-30,CUST0003,Central,Raipur,Mobile App,Furniture,Bookshelf,1,7411.47,0.1,6670.32,4891.57,4891.57,1778.75,Credit Card,Express,2,No
+ORD10350,2025-07-31,CUST0123,North,Delhi,Mobile App,Clothing,Sneakers,5,2966.62,0.15,12608.13,1631.64,8158.2,4449.93,Credit Card,Express,2,No
+ORD10351,2025-07-31,CUST0134,East,Bhubaneswar,Marketplace,Electronics,Laptop,4,49620.87,0.2,158786.78,35727.03,142908.12,15878.66,Credit Card,Standard,1,No
+ORD10352,2025-08-01,CUST0179,North,Chandigarh,Marketplace,Clothing,T-Shirt,4,718.08,0.0,2872.32,301.59,1206.36,1665.96,Debit Card,Standard,6,No
+ORD10353,2025-08-01,CUST0033,East,Patna,Website,Home & Kitchen,Air Fryer,1,7388.73,0.1,6649.86,4950.45,4950.45,1699.41,Cash on Delivery,Express,3,No
+ORD10354,2025-08-02,CUST0129,South,Bengaluru,Website,Clothing,Jacket,3,3341.63,0.25,7518.67,1737.65,5212.95,2305.72,Credit Card,Standard,3,No
+ORD10355,2025-08-03,CUST0030,North,Jaipur,Mobile App,Clothing,T-Shirt,2,780.98,0.0,1561.96,328.01,656.02,905.94,UPI,Express,3,No
+ORD10356,2025-08-04,CUST0048,East,Patna,Mobile App,Home & Kitchen,Mixer Grinder,5,3461.74,0.05,16443.26,2077.04,10385.2,6058.06,UPI,Standard,4,No
+ORD10357,2025-08-04,CUST0033,South,Kochi,Website,Furniture,Bookshelf,3,7867.22,0.0,23601.66,5192.37,15577.11,8024.55,UPI,Express,3,No
+ORD10358,2025-08-05,CUST0170,Central,Raipur,Website,Furniture,Bookshelf,4,7439.84,0.0,29759.36,4910.29,19641.16,0.0,UPI,Express,4,Yes
+ORD10359,2025-08-06,CUST0092,North,Delhi,Website,Electronics,Keyboard,1,1436.26,0.0,1436.26,718.13,718.13,718.13,Credit Card,Standard,2,No
+ORD10360,2025-08-06,CUST0056,North,Jaipur,Website,Furniture,Office Chair,4,6746.15,0.15,22936.91,4182.61,16730.44,6206.47,Net Banking,Standard,3,No
+ORD10361,2025-08-07,CUST0159,North,Lucknow,Website,Furniture,Office Chair,5,6828.07,0.0,34140.35,4233.4,21167.0,12973.35,Credit Card,Standard,5,No
+ORD10362,2025-08-07,CUST0118,West,Pune,Mobile App,Clothing,Sneakers,2,2690.4,0.05,5111.76,1479.72,2959.44,2152.32,Net Banking,Standard,3,No
+ORD10363,2025-08-09,CUST0028,Central,Raipur,Mobile App,Electronics,Smartwatch,1,7012.62,0.1,6311.36,4417.95,4417.95,1893.41,UPI,Same Day,1,No
+ORD10364,2025-08-09,CUST0072,West,Surat,Website,Clothing,Jeans,1,1936.47,0.15,1646.0,929.51,929.51,716.49,Net Banking,Express,3,No
+ORD10365,2025-08-10,CUST0052,West,Mumbai,Website,Electronics,Keyboard,2,1482.68,0.1,2668.82,741.34,1482.68,1186.14,UPI,Standard,3,No
+ORD10366,2025-08-10,CUST0155,Central,Bhopal,Mobile App,Home & Kitchen,Cookware Set,1,2463.67,0.05,2340.49,1404.29,1404.29,936.2,Credit Card,Standard,5,No
+ORD10367,2025-08-12,CUST0093,South,Hyderabad,Mobile App,Clothing,Sneakers,4,2676.79,0.0,10707.16,1472.23,5888.92,4818.24,UPI,Standard,2,No
+ORD10368,2025-08-13,CUST0122,South,Kochi,Mobile App,Home & Kitchen,Mixer Grinder,4,3665.17,0.15,12461.58,2199.1,8796.4,3665.18,UPI,Express,3,No
+ORD10369,2025-08-15,CUST0091,West,Ahmedabad,Website,Clothing,Jacket,1,3395.83,0.1,3056.25,1765.83,1765.83,1290.42,UPI,Standard,7,No
+ORD10370,2025-08-17,CUST0086,South,Hyderabad,Website,Electronics,Headphones,6,2291.52,0.0,13749.12,1260.34,7562.04,6187.08,Debit Card,Standard,2,No
+ORD10371,2025-08-18,CUST0131,West,Surat,Website,Home & Kitchen,Air Fryer,1,8413.24,0.15,7151.25,5636.87,5636.87,1514.38,Net Banking,Standard,4,No
+ORD10372,2025-08-18,CUST0056,North,Chandigarh,Website,Clothing,Sneakers,2,2975.53,0.05,5653.51,1636.54,3273.08,2380.43,Net Banking,Standard,1,No
+ORD10373,2025-08-18,CUST0123,East,Kolkata,Marketplace,Electronics,Keyboard,3,1508.33,0.15,3846.24,754.16,2262.48,1583.76,Credit Card,Express,4,No
+ORD10374,2025-08-19,CUST0003,South,Bengaluru,Website,Clothing,Sneakers,3,2714.85,0.0,8144.55,1493.17,4479.51,3665.04,UPI,Standard,4,No
+ORD10375,2025-08-19,CUST0118,Central,Bhopal,Marketplace,Books,Business Book,3,551.2,0.05,1570.92,187.41,562.23,1008.69,Cash on Delivery,Standard,3,No
+ORD10376,2025-08-20,CUST0136,East,Patna,Marketplace,Furniture,Bookshelf,1,7626.78,0.0,7626.78,5033.67,5033.67,2593.11,UPI,Standard,6,No
+ORD10377,2025-08-20,CUST0153,North,Chandigarh,Website,Clothing,Jeans,1,1758.79,0.0,1758.79,844.22,844.22,914.57,UPI,Standard,4,No
+ORD10378,2025-08-20,CUST0103,South,Kochi,Website,Clothing,T-Shirt,1,726.07,0.0,726.07,304.95,304.95,0.0,UPI,Standard,6,Yes
+ORD10379,2025-08-20,CUST0084,North,Chandigarh,Marketplace,Furniture,Sofa,4,24899.52,0.15,84658.37,17429.66,69718.64,14939.73,Net Banking,Standard,2,No
+ORD10380,2025-08-21,CUST0071,North,Chandigarh,Website,Clothing,Jacket,5,3045.22,0.05,14464.79,1583.51,7917.55,6547.24,Net Banking,Standard,3,No
+ORD10381,2025-08-23,CUST0007,North,Chandigarh,Marketplace,Furniture,Sofa,1,24957.91,0.1,22462.12,17470.54,17470.54,4991.58,UPI,Standard,6,No
+ORD10382,2025-08-23,CUST0132,West,Mumbai,Mobile App,Home & Kitchen,Mixer Grinder,6,3527.9,0.05,20109.03,2116.74,12700.44,7408.59,Debit Card,Express,4,No
+ORD10383,2025-08-24,CUST0121,Central,Indore,Website,Furniture,Study Table,2,9324.08,0.05,17715.75,6060.65,12121.3,5594.45,Credit Card,Same Day,3,No
+ORD10384,2025-08-26,CUST0080,South,Hyderabad,Marketplace,Electronics,Laptop,2,51401.84,0.0,102803.68,37009.32,74018.64,28785.04,Debit Card,Standard,2,No
+ORD10385,2025-08-26,CUST0092,South,Bengaluru,Website,Clothing,T-Shirt,1,762.02,0.05,723.92,320.05,320.05,403.87,UPI,Standard,5,No
+ORD10386,2025-08-27,CUST0034,East,Kolkata,Mobile App,Furniture,Study Table,1,9090.12,0.2,7272.1,5908.58,5908.58,1363.52,Debit Card,Same Day,2,No
+ORD10387,2025-08-27,CUST0041,West,Surat,Marketplace,Electronics,Laptop,3,49401.16,0.05,140793.31,35568.84,106706.52,0.0,Debit Card,Standard,2,Yes
+ORD10388,2025-08-29,CUST0059,East,Patna,Marketplace,Furniture,Office Chair,2,6910.74,0.2,11057.18,4284.66,8569.32,2487.86,UPI,Same Day,3,No
+ORD10389,2025-08-30,CUST0079,Central,Bhopal,Mobile App,Clothing,T-Shirt,1,764.81,0.1,688.33,321.22,321.22,367.11,Debit Card,Express,1,No
+ORD10390,2025-08-30,CUST0040,North,Lucknow,Marketplace,Electronics,Headphones,2,2152.9,0.0,4305.8,1184.1,2368.2,1937.6,Cash on Delivery,Standard,7,No
+ORD10391,2025-08-30,CUST0135,Central,Raipur,Website,Furniture,Bookshelf,1,7565.64,0.1,6809.08,4993.32,4993.32,0.0,Cash on Delivery,Standard,2,Yes
+ORD10392,2025-08-30,CUST0015,East,Bhubaneswar,Mobile App,Home & Kitchen,Mixer Grinder,3,3489.2,0.05,9944.22,2093.52,6280.56,0.0,Net Banking,Standard,4,Yes
+ORD10393,2025-08-31,CUST0094,South,Kochi,Mobile App,Clothing,T-Shirt,3,803.76,0.1,2170.15,337.58,1012.74,1157.41,UPI,Standard,4,No
+ORD10394,2025-08-31,CUST0142,West,Surat,Mobile App,Electronics,Monitor,3,12469.74,0.15,31797.84,8479.42,25438.26,6359.58,Credit Card,Standard,4,No
+ORD10395,2025-08-31,CUST0134,South,Hyderabad,Marketplace,Clothing,Jacket,1,3041.02,0.15,2584.87,1581.33,1581.33,0.0,UPI,Standard,3,Yes
+ORD10396,2025-08-31,CUST0014,South,Kochi,Mobile App,Furniture,Study Table,1,9492.82,0.0,9492.82,6170.33,6170.33,3322.49,UPI,Express,2,No
+ORD10397,2025-09-01,CUST0084,North,Chandigarh,Mobile App,Books,Fiction Novel,2,372.03,0.0,744.06,119.05,238.1,505.96,UPI,Express,4,No
+ORD10398,2025-09-01,CUST0053,South,Hyderabad,Mobile App,Electronics,Laptop,2,52035.3,0.1,93663.54,37465.42,74930.84,18732.7,Credit Card,Express,2,No
+ORD10399,2025-09-02,CUST0066,West,Surat,Website,Furniture,Sofa,1,26633.7,0.1,23970.33,18643.59,18643.59,5326.74,Net Banking,Express,4,No
+ORD10400,2025-09-02,CUST0113,Central,Raipur,Mobile App,Electronics,Headphones,1,2150.76,0.05,2043.22,1182.92,1182.92,860.3,UPI,Standard,5,No
+ORD10401,2025-09-03,CUST0033,East,Kolkata,Website,Electronics,Smartwatch,4,6630.67,0.15,22544.28,4177.32,16709.28,5835.0,Debit Card,Standard,2,No
+ORD10402,2025-09-05,CUST0119,South,Chennai,Mobile App,Books,Business Book,1,543.31,0.15,461.81,184.73,184.73,277.08,Credit Card,Same Day,3,No
+ORD10403,2025-09-05,CUST0062,Central,Indore,Mobile App,Furniture,Office Chair,1,7074.27,0.1,6366.84,4386.05,4386.05,1980.79,Debit Card,Express,2,No
+ORD10404,2025-09-05,CUST0169,North,Lucknow,Marketplace,Furniture,Bookshelf,3,7247.25,0.1,19567.58,4783.19,14349.57,5218.01,Debit Card,Standard,5,No
+ORD10405,2025-09-06,CUST0119,East,Patna,Website,Home & Kitchen,Water Bottle,3,574.12,0.0,1722.36,218.17,654.51,1067.85,UPI,Same Day,5,No
+ORD10406,2025-09-07,CUST0004,South,Bengaluru,Mobile App,Home & Kitchen,Mixer Grinder,1,3629.12,0.0,3629.12,2177.47,2177.47,1451.65,UPI,Standard,1,No
+ORD10407,2025-09-07,CUST0013,West,Mumbai,Marketplace,Clothing,Sneakers,1,2860.21,0.2,2288.17,1573.12,1573.12,715.05,UPI,Standard,6,No
+ORD10408,2025-09-07,CUST0082,South,Chennai,Website,Furniture,Sofa,1,25651.41,0.05,24368.84,17955.99,17955.99,6412.85,Cash on Delivery,Standard,5,No
+ORD10409,2025-09-08,CUST0108,West,Ahmedabad,Mobile App,Furniture,Bookshelf,1,7544.71,0.0,7544.71,4979.51,4979.51,2565.2,UPI,Standard,5,No
+ORD10410,2025-09-09,CUST0175,North,Lucknow,Website,Furniture,Office Chair,3,7060.19,0.1,19062.51,4377.32,13131.96,5930.55,Credit Card,Standard,2,No
+ORD10411,2025-09-11,CUST0088,South,Kochi,Mobile App,Clothing,Sneakers,2,2992.43,0.05,5685.62,1645.84,3291.68,2393.94,Debit Card,Express,4,No
+ORD10412,2025-09-12,CUST0067,South,Kochi,Website,Clothing,Jeans,1,1906.61,0.0,1906.61,915.17,915.17,0.0,Debit Card,Standard,2,Yes
+ORD10413,2025-09-12,CUST0044,Central,Nagpur,Marketplace,Home & Kitchen,Mixer Grinder,1,3584.57,0.05,3405.34,2150.74,2150.74,1254.6,UPI,Same Day,2,No
+ORD10414,2025-09-12,CUST0092,South,Chennai,Mobile App,Furniture,Sofa,2,27413.23,0.0,54826.46,19189.26,38378.52,16447.94,Credit Card,Standard,2,No
+ORD10415,2025-09-13,CUST0027,North,Delhi,Website,Furniture,Study Table,5,9451.16,0.1,42530.22,6143.25,30716.25,11813.97,Credit Card,Standard,3,No
+ORD10416,2025-09-13,CUST0079,East,Bhubaneswar,Mobile App,Books,Business Book,1,499.68,0.1,449.71,169.89,169.89,279.82,UPI,Express,1,No
+ORD10417,2025-09-13,CUST0142,Central,Bhopal,Mobile App,Furniture,Bookshelf,2,7354.99,0.2,11767.98,4854.29,9708.58,2059.4,Credit Card,Express,7,No
+ORD10418,2025-09-14,CUST0040,West,Pune,Marketplace,Clothing,Jacket,4,3260.34,0.2,10433.09,1695.38,6781.52,3651.57,Debit Card,Standard,2,No
+ORD10419,2025-09-15,CUST0151,South,Kochi,Mobile App,Clothing,Jacket,1,3345.51,0.1,3010.96,1739.67,1739.67,1271.29,Cash on Delivery,Standard,5,No
+ORD10420,2025-09-16,CUST0141,East,Guwahati,Website,Clothing,T-Shirt,1,763.2,0.05,725.04,320.54,320.54,404.5,Credit Card,Standard,7,No
+ORD10421,2025-09-19,CUST0040,South,Chennai,Marketplace,Electronics,Monitor,2,12625.06,0.2,20200.1,8585.04,17170.08,0.0,UPI,Standard,4,Yes
+ORD10422,2025-09-19,CUST0027,South,Chennai,Mobile App,Books,Fiction Novel,1,404.86,0.15,344.13,129.56,129.56,214.57,UPI,Express,3,No
+ORD10423,2025-09-19,CUST0001,North,Lucknow,Website,Electronics,Headphones,1,2208.21,0.1,1987.39,1214.52,1214.52,772.87,Cash on Delivery,Same Day,3,No
+ORD10424,2025-09-19,CUST0134,West,Mumbai,Website,Furniture,Bookshelf,3,7398.4,0.0,22195.2,4882.94,14648.82,7546.38,Net Banking,Express,1,No
+ORD10425,2025-09-20,CUST0091,North,Lucknow,Marketplace,Electronics,Laptop,2,51682.16,0.1,93027.89,37211.16,74422.32,0.0,UPI,Express,1,Yes
+ORD10426,2025-09-20,CUST0049,Central,Indore,Mobile App,Clothing,Jacket,2,3062.84,0.1,5513.11,1592.68,3185.36,2327.75,Cash on Delivery,Express,5,No
+ORD10427,2025-09-21,CUST0031,East,Guwahati,Website,Electronics,Keyboard,1,1349.34,0.05,1281.87,674.67,674.67,0.0,Cash on Delivery,Standard,1,Yes
+ORD10428,2025-09-21,CUST0090,South,Chennai,Website,Books,Business Book,5,521.47,0.05,2476.98,177.3,886.5,1590.48,UPI,Standard,4,No
+ORD10429,2025-09-22,CUST0087,North,Jaipur,Marketplace,Electronics,Headphones,2,2069.37,0.0,4138.74,1138.15,2276.3,1862.44,Net Banking,Standard,3,No
+ORD10430,2025-09-23,CUST0163,West,Pune,Website,Clothing,Jeans,1,1802.28,0.0,1802.28,865.09,865.09,937.19,UPI,Standard,3,No
+ORD10431,2025-09-24,CUST0037,West,Surat,Mobile App,Clothing,Jeans,1,1812.78,0.15,1540.86,870.13,870.13,0.0,Net Banking,Standard,6,Yes
+ORD10432,2025-09-26,CUST0132,South,Bengaluru,Website,Furniture,Bookshelf,1,7664.32,0.1,6897.89,5058.45,5058.45,1839.44,Credit Card,Express,5,No
+ORD10433,2025-09-26,CUST0173,Central,Nagpur,Mobile App,Clothing,Jeans,4,1908.65,0.15,6489.41,916.15,3664.6,2824.81,Credit Card,Express,2,No
+ORD10434,2025-09-26,CUST0091,Central,Nagpur,Website,Furniture,Bookshelf,6,7259.71,0.05,41380.35,4791.41,28748.46,12631.89,Credit Card,Express,3,No
+ORD10435,2025-09-26,CUST0121,South,Kochi,Mobile App,Home & Kitchen,Cookware Set,3,2589.11,0.1,6990.6,1475.79,4427.37,2563.23,UPI,Standard,4,No
+ORD10436,2025-09-27,CUST0176,South,Bengaluru,Website,Electronics,Keyboard,2,1373.73,0.25,2060.6,686.87,1373.74,686.86,Credit Card,Standard,4,No
+ORD10437,2025-09-27,CUST0008,South,Hyderabad,Website,Furniture,Bookshelf,5,7394.55,0.05,35124.11,4880.4,24402.0,10722.11,Net Banking,Express,2,No
+ORD10438,2025-09-29,CUST0051,East,Guwahati,Website,Books,Programming Book,2,680.69,0.05,1293.31,238.24,476.48,816.83,UPI,Standard,4,No
+ORD10439,2025-09-29,CUST0050,West,Mumbai,Mobile App,Home & Kitchen,Mixer Grinder,1,3821.85,0.0,3821.85,2293.11,2293.11,1528.74,UPI,Standard,5,No
+ORD10440,2025-09-30,CUST0118,North,Jaipur,Mobile App,Books,Fiction Novel,3,391.83,0.1,1057.94,125.39,376.17,681.77,Debit Card,Same Day,5,No
+ORD10441,2025-09-30,CUST0026,West,Pune,Website,Electronics,Smartwatch,4,6976.17,0.2,22323.74,4394.99,17579.96,4743.78,Net Banking,Express,2,No
+ORD10442,2025-09-30,CUST0146,North,Lucknow,Website,Clothing,Sneakers,3,2732.21,0.1,7376.97,1502.72,4508.16,2868.81,Net Banking,Standard,5,No
+ORD10443,2025-10-01,CUST0141,North,Delhi,Marketplace,Electronics,Laptop,1,52196.26,0.0,52196.26,37581.31,37581.31,14614.95,Credit Card,Standard,3,No
+ORD10444,2025-10-01,CUST0022,South,Hyderabad,Website,Furniture,Study Table,1,8700.6,0.1,7830.54,5655.39,5655.39,2175.15,Credit Card,Standard,4,No
+ORD10445,2025-10-02,CUST0041,South,Chennai,Mobile App,Electronics,Keyboard,4,1467.84,0.0,5871.36,733.92,2935.68,2935.68,Debit Card,Standard,1,No
+ORD10446,2025-10-04,CUST0054,North,Chandigarh,Marketplace,Furniture,Sofa,2,27299.02,0.1,49138.24,19109.31,38218.62,0.0,Debit Card,Same Day,6,Yes
+ORD10447,2025-10-04,CUST0080,East,Kolkata,Marketplace,Furniture,Office Chair,3,7088.55,0.05,20202.37,4394.9,13184.7,7017.67,UPI,Express,2,No
+ORD10448,2025-10-04,CUST0012,West,Mumbai,Mobile App,Home & Kitchen,Mixer Grinder,3,3520.35,0.25,7920.79,2112.21,6336.63,1584.16,Credit Card,Standard,4,No
+ORD10449,2025-10-05,CUST0168,West,Surat,Website,Electronics,Smartwatch,2,6697.81,0.0,13395.62,4219.62,8439.24,4956.38,Debit Card,Standard,2,No
+ORD10450,2025-10-05,CUST0142,North,Delhi,Marketplace,Home & Kitchen,Air Fryer,3,7898.07,0.0,23694.21,5291.71,15875.13,7819.08,UPI,Express,4,No
+ORD10451,2025-10-06,CUST0082,North,Chandigarh,Marketplace,Electronics,Laptop,2,49068.74,0.25,73603.11,35329.49,70658.98,0.0,Credit Card,Standard,6,Yes
+ORD10452,2025-10-07,CUST0165,North,Chandigarh,Website,Furniture,Sofa,3,26854.19,0.05,76534.44,18797.93,56393.79,20140.65,Net Banking,Standard,3,No
+ORD10453,2025-10-07,CUST0031,North,Delhi,Mobile App,Electronics,Smartwatch,2,6679.7,0.0,13359.4,4208.21,8416.42,4942.98,UPI,Standard,5,No
+ORD10454,2025-10-07,CUST0112,North,Lucknow,Website,Clothing,Jacket,2,3057.35,0.05,5808.97,1589.82,3179.64,2629.33,UPI,Standard,3,No
+ORD10455,2025-10-08,CUST0122,South,Kochi,Website,Furniture,Study Table,1,9042.57,0.2,7234.06,5877.67,5877.67,1356.39,Net Banking,Same Day,5,No
+ORD10456,2025-10-08,CUST0003,South,Hyderabad,Mobile App,Home & Kitchen,Air Fryer,3,7994.49,0.05,22784.3,5356.31,16068.93,6715.37,Cash on Delivery,Standard,4,No
+ORD10457,2025-10-09,CUST0175,East,Bhubaneswar,Website,Electronics,Laptop,2,52190.89,0.1,93943.6,37577.44,75154.88,18788.72,Credit Card,Standard,4,No
+ORD10458,2025-10-09,CUST0137,South,Chennai,Marketplace,Furniture,Sofa,3,27823.15,0.0,83469.45,19476.2,58428.6,25040.85,UPI,Standard,4,No
+ORD10459,2025-10-10,CUST0159,North,Delhi,Marketplace,Electronics,Monitor,1,12627.16,0.0,12627.16,8586.47,8586.47,4040.69,UPI,Standard,4,No
+ORD10460,2025-10-11,CUST0104,West,Pune,Website,Clothing,Sneakers,2,2913.05,0.05,5534.8,1602.18,3204.36,2330.44,Credit Card,Same Day,4,No
+ORD10461,2025-10-12,CUST0106,South,Bengaluru,Mobile App,Home & Kitchen,Cookware Set,1,2468.89,0.1,2222.0,1407.27,1407.27,814.73,Credit Card,Standard,4,No
+ORD10462,2025-10-12,CUST0082,Central,Nagpur,Website,Books,Programming Book,2,616.24,0.1,1109.23,215.68,431.36,677.87,Debit Card,Standard,3,No
+ORD10463,2025-10-12,CUST0041,West,Surat,Mobile App,Clothing,Sneakers,2,2869.39,0.15,4877.96,1578.16,3156.32,0.0,UPI,Standard,4,Yes
+ORD10464,2025-10-12,CUST0155,East,Kolkata,Website,Home & Kitchen,Mixer Grinder,3,3537.04,0.0,10611.12,2122.22,6366.66,4244.46,Credit Card,Standard,4,No
+ORD10465,2025-10-12,CUST0009,South,Kochi,Website,Home & Kitchen,Cookware Set,2,2523.78,0.05,4795.18,1438.55,2877.1,1918.08,Debit Card,Standard,4,No
+ORD10466,2025-10-13,CUST0144,South,Kochi,Marketplace,Electronics,Laptop,4,53180.83,0.05,202087.15,38290.2,153160.8,48926.35,UPI,Standard,2,No
+ORD10467,2025-10-13,CUST0003,West,Surat,Mobile App,Furniture,Bookshelf,2,7270.43,0.0,14540.86,4798.48,9596.96,4943.9,Net Banking,Standard,5,No
+ORD10468,2025-10-14,CUST0152,Central,Raipur,Mobile App,Furniture,Bookshelf,2,7998.98,0.1,14398.16,5279.33,10558.66,3839.5,Debit Card,Standard,3,No
+ORD10469,2025-10-14,CUST0076,North,Lucknow,Website,Clothing,Sneakers,1,2708.55,0.0,2708.55,1489.7,1489.7,1218.85,Credit Card,Express,4,No
+ORD10470,2025-10-14,CUST0173,West,Surat,Website,Electronics,Smartwatch,1,6887.22,0.2,5509.78,4338.95,4338.95,0.0,UPI,Express,4,Yes
+ORD10471,2025-10-15,CUST0152,South,Hyderabad,Website,Books,Business Book,1,545.02,0.1,490.52,185.31,185.31,305.21,Debit Card,Same Day,2,No
+ORD10472,2025-10-15,CUST0139,Central,Nagpur,Marketplace,Electronics,Keyboard,1,1328.61,0.15,1129.32,664.3,664.3,0.0,Net Banking,Express,3,Yes
+ORD10473,2025-10-15,CUST0050,Central,Bhopal,Mobile App,Electronics,Laptop,4,55400.49,0.1,199441.76,39888.35,159553.4,39888.36,Debit Card,Same Day,6,No
+ORD10474,2025-10-17,CUST0009,West,Surat,Marketplace,Clothing,Jeans,3,1863.38,0.2,4472.11,894.42,2683.26,0.0,Cash on Delivery,Standard,1,Yes
+ORD10475,2025-10-17,CUST0136,South,Bengaluru,Website,Home & Kitchen,Cookware Set,1,2304.0,0.1,2073.6,1313.28,1313.28,760.32,UPI,Standard,6,No
+ORD10476,2025-10-18,CUST0152,Central,Bhopal,Marketplace,Furniture,Bookshelf,2,7697.12,0.05,14624.53,5080.1,10160.2,4464.33,Net Banking,Express,4,No
+ORD10477,2025-10-18,CUST0128,South,Chennai,Marketplace,Electronics,Keyboard,2,1333.17,0.15,2266.39,666.59,1333.18,933.21,Credit Card,Same Day,2,No
+ORD10478,2025-10-18,CUST0019,Central,Nagpur,Mobile App,Home & Kitchen,Air Fryer,4,8227.43,0.05,31264.23,5512.38,22049.52,9214.71,UPI,Standard,4,No
+ORD10479,2025-10-18,CUST0072,Central,Indore,Mobile App,Clothing,Jacket,2,3348.6,0.1,6027.48,1741.27,3482.54,2544.94,Debit Card,Standard,5,No
+ORD10480,2025-10-20,CUST0061,West,Pune,Website,Clothing,T-Shirt,1,780.24,0.1,702.22,327.7,327.7,374.52,UPI,Express,3,No
+ORD10481,2025-10-20,CUST0130,West,Surat,Mobile App,Home & Kitchen,Cookware Set,1,2309.23,0.05,2193.77,1316.26,1316.26,877.51,Credit Card,Standard,4,No
+ORD10482,2025-10-21,CUST0170,South,Bengaluru,Mobile App,Clothing,Jeans,2,1912.25,0.0,3824.5,917.88,1835.76,1988.74,UPI,Standard,3,No
+ORD10483,2025-10-21,CUST0161,East,Bhubaneswar,Website,Furniture,Office Chair,5,6487.3,0.0,32436.5,4022.13,20110.65,12325.85,Net Banking,Same Day,2,No
+ORD10484,2025-10-21,CUST0179,West,Ahmedabad,Mobile App,Clothing,T-Shirt,2,731.51,0.1,1316.72,307.23,614.46,702.26,Debit Card,Standard,3,No
+ORD10485,2025-10-21,CUST0024,West,Pune,Mobile App,Home & Kitchen,Mixer Grinder,1,3529.87,0.1,3176.88,2117.92,2117.92,1058.96,UPI,Standard,4,No
+ORD10486,2025-10-21,CUST0087,West,Mumbai,Website,Electronics,Smartphone,1,25198.29,0.0,25198.29,19150.7,19150.7,6047.59,UPI,Standard,5,No
+ORD10487,2025-10-22,CUST0106,North,Delhi,Mobile App,Books,Exam Guide,2,453.05,0.15,770.19,163.1,326.2,443.99,Net Banking,Standard,1,No
+ORD10488,2025-10-23,CUST0130,North,Chandigarh,Website,Electronics,Keyboard,3,1488.75,0.05,4242.94,744.38,2233.14,2009.8,UPI,Express,2,No
+ORD10489,2025-10-23,CUST0048,East,Guwahati,Website,Electronics,Monitor,2,13110.06,0.15,22287.1,8914.84,17829.68,4457.42,Credit Card,Standard,5,No
+ORD10490,2025-10-25,CUST0108,East,Kolkata,Website,Electronics,Smartphone,4,25508.24,0.15,86728.02,19386.26,77545.04,0.0,UPI,Same Day,3,Yes
+ORD10491,2025-10-26,CUST0071,East,Kolkata,Website,Electronics,Monitor,3,12962.3,0.15,33053.86,8814.36,26443.08,6610.78,Net Banking,Standard,3,No
+ORD10492,2025-10-27,CUST0145,West,Ahmedabad,Mobile App,Furniture,Office Chair,3,6825.87,0.05,19453.73,4232.04,12696.12,6757.61,Credit Card,Standard,1,No
+ORD10493,2025-10-28,CUST0003,West,Ahmedabad,Website,Furniture,Sofa,1,25569.86,0.1,23012.87,17898.9,17898.9,5113.97,Net Banking,Standard,4,No
+ORD10494,2025-10-29,CUST0003,South,Hyderabad,Website,Electronics,Keyboard,2,1505.92,0.25,2258.88,752.96,1505.92,752.96,Credit Card,Express,3,No
+ORD10495,2025-10-29,CUST0061,East,Patna,Website,Home & Kitchen,Air Fryer,3,7378.65,0.05,21029.15,4943.7,14831.1,6198.05,Credit Card,Same Day,4,No
+ORD10496,2025-10-29,CUST0108,Central,Nagpur,Website,Clothing,Sneakers,1,2951.84,0.1,2656.66,1623.51,1623.51,1033.15,Credit Card,Express,2,No
+ORD10497,2025-10-30,CUST0118,North,Lucknow,Mobile App,Clothing,Jacket,4,3392.04,0.15,11532.94,1763.86,7055.44,4477.5,UPI,Express,2,No
+ORD10498,2025-10-30,CUST0019,North,Chandigarh,Marketplace,Home & Kitchen,Mixer Grinder,3,3877.4,0.2,9305.76,2326.44,6979.32,2326.44,Net Banking,Standard,2,No
+ORD10499,2025-10-30,CUST0032,North,Lucknow,Marketplace,Books,Programming Book,1,622.32,0.05,591.2,217.81,217.81,0.0,Net Banking,Same Day,3,Yes
+ORD10500,2025-10-30,CUST0058,South,Bengaluru,Website,Furniture,Office Chair,1,7340.83,0.15,6239.71,4551.31,4551.31,1688.4,Credit Card,Standard,3,No
+ORD10501,2025-10-31,CUST0153,South,Kochi,Marketplace,Clothing,T-Shirt,1,709.01,0.0,709.01,297.78,297.78,411.23,Net Banking,Standard,4,No
+ORD10502,2025-10-31,CUST0014,North,Delhi,Marketplace,Furniture,Study Table,1,9274.89,0.2,7419.91,6028.68,6028.68,1391.23,UPI,Standard,1,No
+ORD10503,2025-10-31,CUST0095,North,Chandigarh,Mobile App,Home & Kitchen,Mixer Grinder,2,3418.61,0.05,6495.36,2051.17,4102.34,2393.02,UPI,Standard,2,No
+ORD10504,2025-10-31,CUST0032,West,Surat,Mobile App,Clothing,T-Shirt,1,781.57,0.05,742.49,328.26,328.26,0.0,Debit Card,Standard,3,Yes
+ORD10505,2025-10-31,CUST0115,North,Delhi,Marketplace,Clothing,T-Shirt,1,725.77,0.1,653.19,304.82,304.82,348.37,Credit Card,Express,7,No
+ORD10506,2025-11-01,CUST0121,South,Chennai,Mobile App,Clothing,T-Shirt,1,732.42,0.05,695.8,307.62,307.62,388.18,Debit Card,Standard,5,No
+ORD10507,2025-11-02,CUST0066,North,Delhi,Mobile App,Electronics,Monitor,3,11866.05,0.05,33818.24,8068.91,24206.73,9611.51,UPI,Standard,2,No
+ORD10508,2025-11-03,CUST0125,West,Mumbai,Mobile App,Home & Kitchen,Cookware Set,1,2338.96,0.05,2222.01,1333.21,1333.21,888.8,UPI,Standard,2,No
+ORD10509,2025-11-03,CUST0111,North,Chandigarh,Mobile App,Clothing,Jeans,3,1774.24,0.15,4524.31,851.64,2554.92,1969.39,Net Banking,Express,3,No
+ORD10510,2025-11-03,CUST0036,South,Hyderabad,Website,Electronics,Smartphone,2,22573.26,0.0,45146.52,17155.68,34311.36,10835.16,Credit Card,Express,6,No
+ORD10511,2025-11-04,CUST0083,West,Ahmedabad,Mobile App,Clothing,Jacket,1,3447.48,0.1,3102.73,1792.69,1792.69,1310.04,Credit Card,Standard,7,No
+ORD10512,2025-11-04,CUST0004,South,Hyderabad,Mobile App,Furniture,Bookshelf,2,7604.21,0.0,15208.42,5018.78,10037.56,5170.86,UPI,Express,3,No
+ORD10513,2025-11-05,CUST0152,West,Surat,Website,Clothing,T-Shirt,1,756.03,0.0,756.03,317.53,317.53,0.0,Net Banking,Standard,3,Yes
+ORD10514,2025-11-06,CUST0027,East,Guwahati,Website,Clothing,Sneakers,2,2689.69,0.0,5379.38,1479.33,2958.66,2420.72,UPI,Standard,1,No
+ORD10515,2025-11-07,CUST0108,West,Pune,Mobile App,Furniture,Bookshelf,1,7610.06,0.0,7610.06,5022.64,5022.64,2587.42,Credit Card,Standard,2,No
+ORD10516,2025-11-07,CUST0174,North,Chandigarh,Mobile App,Clothing,Jacket,1,3147.6,0.1,2832.84,1636.75,1636.75,1196.09,Cash on Delivery,Standard,2,No
+ORD10517,2025-11-08,CUST0076,South,Hyderabad,Mobile App,Electronics,Monitor,3,12740.35,0.15,32487.89,8663.44,25990.32,6497.57,UPI,Standard,2,No
+ORD10518,2025-11-09,CUST0105,Central,Raipur,Marketplace,Books,Programming Book,2,686.82,0.05,1304.96,240.39,480.78,824.18,Credit Card,Standard,4,No
+ORD10519,2025-11-09,CUST0045,North,Jaipur,Website,Clothing,Jacket,4,3032.33,0.0,12129.32,1576.81,6307.24,5822.08,Net Banking,Standard,5,No
+ORD10520,2025-11-09,CUST0035,North,Lucknow,Mobile App,Furniture,Office Chair,1,6416.58,0.1,5774.92,3978.28,3978.28,0.0,UPI,Express,1,Yes
+ORD10521,2025-11-10,CUST0071,West,Surat,Marketplace,Electronics,Keyboard,1,1425.9,0.15,1212.02,712.95,712.95,499.07,UPI,Same Day,4,No
+ORD10522,2025-11-10,CUST0169,Central,Indore,Website,Books,Exam Guide,1,505.26,0.15,429.47,181.89,181.89,247.58,Cash on Delivery,Standard,4,No
+ORD10523,2025-11-12,CUST0016,North,Delhi,Marketplace,Home & Kitchen,Water Bottle,3,543.9,0.15,1386.94,206.68,620.04,766.9,Net Banking,Standard,2,No
+ORD10524,2025-11-13,CUST0110,East,Patna,Website,Clothing,Jacket,3,3276.95,0.1,8847.76,1704.01,5112.03,3735.73,Net Banking,Standard,2,No
+ORD10525,2025-11-13,CUST0073,West,Ahmedabad,Mobile App,Clothing,Jeans,1,1933.32,0.05,1836.65,927.99,927.99,908.66,Debit Card,Standard,3,No
+ORD10526,2025-11-16,CUST0076,North,Lucknow,Marketplace,Home & Kitchen,Cookware Set,4,2551.95,0.2,8166.24,1454.61,5818.44,2347.8,Debit Card,Standard,3,No
+ORD10527,2025-11-16,CUST0166,West,Ahmedabad,Mobile App,Home & Kitchen,Air Fryer,3,7630.78,0.05,21747.72,5112.62,15337.86,6409.86,Cash on Delivery,Standard,3,No
+ORD10528,2025-11-18,CUST0083,West,Surat,Mobile App,Clothing,Jeans,1,1782.47,0.2,1425.98,855.59,855.59,570.39,Credit Card,Standard,1,No
+ORD10529,2025-11-20,CUST0052,Central,Indore,Marketplace,Home & Kitchen,Water Bottle,1,584.43,0.05,555.21,222.08,222.08,333.13,Debit Card,Standard,4,No
+ORD10530,2025-11-21,CUST0036,North,Delhi,Website,Home & Kitchen,Water Bottle,1,592.17,0.0,592.17,225.02,225.02,367.15,Debit Card,Standard,4,No
+ORD10531,2025-11-21,CUST0028,West,Ahmedabad,Website,Home & Kitchen,Cookware Set,2,2310.13,0.15,3927.22,1316.77,2633.54,1293.68,Credit Card,Standard,4,No
+ORD10532,2025-11-22,CUST0018,North,Jaipur,Website,Clothing,Sneakers,1,2929.35,0.0,2929.35,1611.14,1611.14,1318.21,Credit Card,Same Day,2,No
+ORD10533,2025-11-22,CUST0062,Central,Raipur,Mobile App,Clothing,T-Shirt,2,787.2,0.1,1416.96,330.62,661.24,755.72,UPI,Standard,3,No
+ORD10534,2025-11-22,CUST0045,South,Hyderabad,Marketplace,Furniture,Office Chair,1,6962.39,0.2,5569.91,4316.68,4316.68,1253.23,UPI,Standard,3,No
+ORD10535,2025-11-22,CUST0147,Central,Raipur,Website,Home & Kitchen,Water Bottle,1,570.14,0.0,570.14,216.65,216.65,353.49,Debit Card,Express,3,No
+ORD10536,2025-11-23,CUST0060,South,Hyderabad,Mobile App,Clothing,Jeans,3,1874.4,0.05,5342.04,899.71,2699.13,2642.91,UPI,Express,3,No
+ORD10537,2025-11-23,CUST0045,East,Kolkata,Mobile App,Home & Kitchen,Cookware Set,3,2547.06,0.2,6112.94,1451.82,4355.46,1757.48,Cash on Delivery,Standard,2,No
+ORD10538,2025-11-24,CUST0133,West,Surat,Marketplace,Furniture,Office Chair,1,7113.02,0.05,6757.37,4410.07,4410.07,2347.3,Debit Card,Express,2,No
+ORD10539,2025-11-24,CUST0179,West,Mumbai,Mobile App,Electronics,Smartphone,1,25413.16,0.1,22871.84,19314.0,19314.0,3557.84,UPI,Express,3,No
+ORD10540,2025-11-25,CUST0123,East,Patna,Website,Books,Business Book,1,552.68,0.1,497.41,187.91,187.91,309.5,Cash on Delivery,Standard,4,No
+ORD10541,2025-11-26,CUST0033,West,Mumbai,Website,Electronics,Keyboard,3,1408.01,0.0,4224.03,704.0,2112.0,2112.03,UPI,Express,7,No
+ORD10542,2025-11-26,CUST0077,North,Chandigarh,Website,Electronics,Headphones,1,2161.23,0.25,1620.92,1188.68,1188.68,0.0,UPI,Standard,4,Yes
+ORD10543,2025-11-27,CUST0031,North,Lucknow,Marketplace,Furniture,Bookshelf,1,7580.94,0.1,6822.85,5003.42,5003.42,1819.43,UPI,Express,4,No
+ORD10544,2025-11-27,CUST0145,West,Mumbai,Website,Electronics,Smartphone,2,23500.73,0.15,39951.24,17860.55,35721.1,4230.14,Net Banking,Standard,3,No
+ORD10545,2025-11-28,CUST0158,Central,Raipur,Mobile App,Electronics,Monitor,1,12367.29,0.05,11748.93,8409.76,8409.76,3339.17,Credit Card,Same Day,4,No
+ORD10546,2025-12-01,CUST0170,East,Guwahati,Mobile App,Books,Fiction Novel,3,391.52,0.1,1057.1,125.29,375.87,681.23,Debit Card,Standard,7,No
+ORD10547,2025-12-01,CUST0109,Central,Nagpur,Marketplace,Home & Kitchen,Water Bottle,3,553.88,0.0,1661.64,210.47,631.41,1030.23,Cash on Delivery,Standard,4,No
+ORD10548,2025-12-01,CUST0100,West,Mumbai,Mobile App,Furniture,Study Table,3,9097.62,0.25,20469.65,5913.45,17740.35,2729.3,UPI,Standard,2,No
+ORD10549,2025-12-03,CUST0132,South,Chennai,Website,Electronics,Keyboard,1,1359.34,0.2,1087.47,679.67,679.67,407.8,Debit Card,Standard,3,No
+ORD10550,2025-12-03,CUST0003,Central,Indore,Website,Electronics,Laptop,2,50662.78,0.15,86126.73,36477.2,72954.4,13172.33,UPI,Express,1,No
+ORD10551,2025-12-04,CUST0105,Central,Indore,Mobile App,Clothing,Jacket,1,3311.41,0.1,2980.27,1721.93,1721.93,0.0,Credit Card,Express,3,Yes
+ORD10552,2025-12-04,CUST0003,West,Mumbai,Website,Home & Kitchen,Mixer Grinder,2,3796.4,0.0,7592.8,2277.84,4555.68,3037.12,Debit Card,Standard,1,No
+ORD10553,2025-12-04,CUST0119,Central,Indore,Marketplace,Furniture,Bookshelf,6,7601.35,0.1,41047.29,5016.89,30101.34,10945.95,Debit Card,Standard,5,No
+ORD10554,2025-12-04,CUST0160,South,Kochi,Website,Books,Business Book,1,507.37,0.15,431.26,172.51,172.51,258.75,Credit Card,Express,3,No
+ORD10555,2025-12-04,CUST0079,South,Bengaluru,Mobile App,Clothing,Jeans,3,1801.79,0.0,5405.37,864.86,2594.58,2810.79,Credit Card,Standard,6,No
+ORD10556,2025-12-05,CUST0035,West,Surat,Website,Electronics,Monitor,1,13300.46,0.2,10640.37,9044.31,9044.31,1596.06,Credit Card,Standard,5,No
+ORD10557,2025-12-05,CUST0062,South,Kochi,Website,Electronics,Keyboard,1,1425.11,0.15,1211.34,712.55,712.55,498.79,Cash on Delivery,Express,3,No
+ORD10558,2025-12-05,CUST0069,North,Chandigarh,Mobile App,Clothing,Jeans,2,1730.99,0.0,3461.98,830.88,1661.76,1800.22,Debit Card,Standard,5,No
+ORD10559,2025-12-05,CUST0081,West,Mumbai,Website,Clothing,Jeans,2,1797.44,0.05,3415.14,862.77,1725.54,1689.6,Credit Card,Standard,3,No
+ORD10560,2025-12-07,CUST0040,East,Guwahati,Mobile App,Home & Kitchen,Water Bottle,2,578.3,0.15,983.11,219.75,439.5,543.61,UPI,Same Day,3,No
+ORD10561,2025-12-07,CUST0011,East,Bhubaneswar,Mobile App,Furniture,Study Table,1,8774.75,0.0,8774.75,5703.59,5703.59,3071.16,Credit Card,Standard,1,No
+ORD10562,2025-12-08,CUST0048,West,Ahmedabad,Website,Books,Business Book,2,546.95,0.0,1093.9,185.96,371.92,721.98,UPI,Standard,6,No
+ORD10563,2025-12-08,CUST0116,West,Mumbai,Mobile App,Furniture,Sofa,4,27423.88,0.05,104210.74,19196.72,76786.88,27423.86,Credit Card,Standard,7,No
+ORD10564,2025-12-08,CUST0104,South,Hyderabad,Website,Furniture,Bookshelf,2,7809.05,0.05,14837.19,5153.97,10307.94,4529.25,Debit Card,Standard,3,No
+ORD10565,2025-12-09,CUST0137,South,Kochi,Mobile App,Home & Kitchen,Air Fryer,4,7689.13,0.05,29218.69,5151.72,20606.88,8611.81,Debit Card,Standard,5,No
+ORD10566,2025-12-09,CUST0016,East,Guwahati,Mobile App,Electronics,Smartphone,2,24216.72,0.1,43590.1,18404.71,36809.42,6780.68,Net Banking,Express,3,No
+ORD10567,2025-12-09,CUST0052,West,Pune,Website,Electronics,Monitor,1,12628.16,0.0,12628.16,8587.15,8587.15,4041.01,UPI,Express,7,No
+ORD10568,2025-12-10,CUST0136,Central,Indore,Mobile App,Clothing,Jacket,1,3258.13,0.1,2932.32,1694.23,1694.23,0.0,Debit Card,Express,4,Yes
+ORD10569,2025-12-12,CUST0073,South,Chennai,Marketplace,Books,Business Book,1,535.11,0.0,535.11,181.94,181.94,353.17,Debit Card,Express,4,No
+ORD10570,2025-12-13,CUST0084,East,Bhubaneswar,Mobile App,Electronics,Headphones,1,2130.16,0.05,2023.65,1171.59,1171.59,852.06,Credit Card,Same Day,2,No
+ORD10571,2025-12-14,CUST0060,South,Bengaluru,Mobile App,Electronics,Smartphone,1,23290.56,0.0,23290.56,17700.83,17700.83,5589.73,UPI,Standard,3,No
+ORD10572,2025-12-15,CUST0170,North,Delhi,Mobile App,Clothing,Jacket,2,3262.13,0.1,5871.83,1696.31,3392.62,2479.21,UPI,Standard,3,No
+ORD10573,2025-12-15,CUST0012,West,Pune,Website,Electronics,Smartwatch,3,6839.66,0.05,19493.03,4308.99,12926.97,6566.06,Credit Card,Same Day,4,No
+ORD10574,2025-12-16,CUST0094,West,Surat,Mobile App,Furniture,Bookshelf,1,7212.14,0.0,7212.14,4760.01,4760.01,2452.13,UPI,Same Day,3,No
+ORD10575,2025-12-17,CUST0058,East,Patna,Mobile App,Clothing,Sneakers,2,2924.18,0.15,4971.11,1608.3,3216.6,1754.51,Credit Card,Same Day,4,No
+ORD10576,2025-12-17,CUST0106,West,Pune,Mobile App,Home & Kitchen,Air Fryer,4,8045.6,0.05,30573.28,5390.55,21562.2,9011.08,Debit Card,Standard,3,No
+ORD10577,2025-12-17,CUST0047,South,Chennai,Mobile App,Electronics,Headphones,5,2368.23,0.05,11249.09,1302.53,6512.65,4736.44,Credit Card,Express,4,No
+ORD10578,2025-12-18,CUST0140,Central,Raipur,Mobile App,Clothing,Jacket,1,3325.28,0.0,3325.28,1729.15,1729.15,1596.13,Debit Card,Standard,4,No
+ORD10579,2025-12-18,CUST0161,West,Mumbai,Website,Home & Kitchen,Water Bottle,2,526.18,0.25,789.27,199.95,399.9,389.37,Credit Card,Express,4,No
+ORD10580,2025-12-18,CUST0095,Central,Nagpur,Website,Furniture,Study Table,1,9158.04,0.1,8242.24,5952.73,5952.73,2289.51,Credit Card,Standard,4,No
+ORD10581,2025-12-19,CUST0045,West,Mumbai,Mobile App,Furniture,Bookshelf,5,7078.5,0.1,31853.25,4671.81,23359.05,8494.2,Net Banking,Standard,7,No
+ORD10582,2025-12-20,CUST0013,South,Bengaluru,Website,Home & Kitchen,Water Bottle,1,563.03,0.1,506.73,213.95,213.95,0.0,UPI,Standard,6,Yes
+ORD10583,2025-12-20,CUST0151,East,Kolkata,Mobile App,Home & Kitchen,Mixer Grinder,3,3819.39,0.05,10885.26,2291.63,6874.89,4010.37,Cash on Delivery,Express,4,No
+ORD10584,2025-12-20,CUST0135,South,Chennai,Mobile App,Home & Kitchen,Water Bottle,1,557.68,0.0,557.68,211.92,211.92,0.0,UPI,Same Day,7,Yes
+ORD10585,2025-12-20,CUST0005,South,Chennai,Mobile App,Electronics,Monitor,2,13464.6,0.25,20196.9,9155.93,18311.86,1885.04,UPI,Standard,4,No
+ORD10586,2025-12-21,CUST0146,East,Patna,Website,Books,Business Book,1,504.08,0.0,504.08,171.39,171.39,332.69,Debit Card,Standard,6,No
+ORD10587,2025-12-21,CUST0036,Central,Raipur,Mobile App,Clothing,T-Shirt,1,806.01,0.0,806.01,338.52,338.52,467.49,UPI,Standard,3,No
+ORD10588,2025-12-22,CUST0080,South,Chennai,Mobile App,Furniture,Sofa,2,25833.48,0.0,51666.96,18083.44,36166.88,15500.08,Credit Card,Standard,1,No
+ORD10589,2025-12-22,CUST0068,South,Bengaluru,Website,Electronics,Headphones,4,2359.79,0.15,8023.29,1297.88,5191.52,2831.77,Debit Card,Express,3,No
+ORD10590,2025-12-23,CUST0159,West,Mumbai,Mobile App,Furniture,Bookshelf,1,7171.36,0.25,5378.52,4733.1,4733.1,645.42,Net Banking,Express,4,No
+ORD10591,2025-12-24,CUST0049,West,Ahmedabad,Mobile App,Home & Kitchen,Mixer Grinder,1,3625.84,0.05,3444.55,2175.5,2175.5,1269.05,Debit Card,Express,3,No
+ORD10592,2025-12-25,CUST0172,South,Hyderabad,Website,Electronics,Headphones,1,2146.88,0.05,2039.54,1180.78,1180.78,858.76,UPI,Standard,4,No
+ORD10593,2025-12-26,CUST0173,South,Bengaluru,Mobile App,Electronics,Smartwatch,2,6593.53,0.1,11868.35,4153.92,8307.84,3560.51,Credit Card,Express,2,No
+ORD10594,2025-12-28,CUST0079,South,Bengaluru,Marketplace,Electronics,Monitor,5,12258.96,0.2,49035.84,8336.09,41680.45,7355.39,Credit Card,Standard,3,No
+ORD10595,2025-12-28,CUST0077,West,Mumbai,Mobile App,Electronics,Smartwatch,1,6233.73,0.1,5610.36,3927.25,3927.25,1683.11,UPI,Express,4,No
+ORD10596,2025-12-29,CUST0006,North,Chandigarh,Mobile App,Home & Kitchen,Water Bottle,3,575.81,0.05,1641.06,218.81,656.43,984.63,Credit Card,Standard,4,No
+ORD10597,2025-12-29,CUST0155,West,Mumbai,Mobile App,Home & Kitchen,Cookware Set,5,2311.59,0.0,11557.95,1317.61,6588.05,4969.9,Credit Card,Standard,6,No
+ORD10598,2025-12-30,CUST0026,West,Mumbai,Website,Electronics,Headphones,2,2223.16,0.0,4446.32,1222.74,2445.48,2000.84,Debit Card,Express,2,No
+ORD10599,2025-12-30,CUST0059,Central,Indore,Website,Books,Fiction Novel,1,393.9,0.05,374.2,126.05,126.05,248.15,Credit Card,Standard,3,No
+ORD10600,2025-12-31,CUST0046,West,Ahmedabad,Marketplace,Clothing,T-Shirt,1,756.73,0.1,681.06,317.83,317.83,363.23,UPI,Same Day,4,No

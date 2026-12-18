@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+seaborn
+streamlit
+ollama
+sqlalchemy
+openpyxl
+reportlab

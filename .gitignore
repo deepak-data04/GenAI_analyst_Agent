@@ -3,3 +3,11 @@ venv/
 .idea/
 __pycache__/
 *.pyc
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment files
+.env
